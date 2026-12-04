@@ -52,7 +52,7 @@
         android:theme="@style/Theme.Apichat"
         android:usesCleartextTraffic="false" >
         <activity
-            android:name="com.apichat.app.ui.MainActivity"
+            android:name="com.apichat.app.ui.screens.splash.SplashScreenActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" >
             <intent-filter>

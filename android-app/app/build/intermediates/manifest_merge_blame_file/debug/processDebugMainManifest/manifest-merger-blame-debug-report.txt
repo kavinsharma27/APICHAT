@@ -96,8 +96,8 @@
 53-->D:\PROJECTS\APICHAT\android-app\app\src\main\AndroidManifest.xml:31:9-45
 54        <activity
 54-->D:\PROJECTS\APICHAT\android-app\app\src\main\AndroidManifest.xml:34:9-49:20
-55            android:name="com.apichat.app.ui.MainActivity"
-55-->D:\PROJECTS\APICHAT\android-app\app\src\main\AndroidManifest.xml:35:13-44
+55            android:name="com.apichat.app.ui.screens.splash.SplashScreenActivity"
+55-->D:\PROJECTS\APICHAT\android-app\app\src\main\AndroidManifest.xml:35:13-67
 56            android:exported="true"
 56-->D:\PROJECTS\APICHAT\android-app\app\src\main\AndroidManifest.xml:36:13-36
 57            android:windowSoftInputMode="adjustResize" >
