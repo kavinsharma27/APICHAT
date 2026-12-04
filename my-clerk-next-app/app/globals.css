@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* 
+  APICHAT Custom Theme
+  A modern, warm design system for real-time messaging
+  
+  Palette:
+    - Primary: #1a73e8 (blue accent)
+    - Surface light: #fafafa → #ffffff  
+    - Surface dark: #121212 → #1e1e1e
+    - Text primary: #1a1a1a → #e0e0e0
+    - Success: #4caf50 (green for online status)
+*/
+
+:root {
+  --background: #fafafa;
+  --foreground: #1a1a1a;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #1a73e8;
+  --primary-hover: #1557b0;
+  --primary-light: #f0f4ff;
+  --secondary: #f0f4ff;
+  --secondary-foreground: #1a73e8;
+  --muted: #f5f5f5;
+  --muted-foreground: #666666;
+  --accent: #f0f4ff;
+  --accent-foreground: #1a73e8;
+  --destructive: #e53935;
+  --destructive-foreground: #ffffff;
+  --border: #e0e0e0;
+  --ring: #1a73e8;
+  --radius: 12px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark {
+  --background: #121212;
+  --foreground: #e0e0e0;
+  --card: #1e1e1e;
+  --card-foreground: #e0e0e0;
+  --popover: #1e1e1e;
+  --popover-foreground: #e0e0e0;
+  --primary: #4dabf7;
+  --primary-hover: #3d9ae7;
+  --primary-light: #2c2c2c;
+  --secondary: #2c2c2c;
+  --secondary-foreground: #4dabf7;
+  --muted: #1a1a1a;
+  --muted-foreground: #aaaaaa;
+  --accent: #2c2c2c;
+  --accent-foreground: #4dabf7;
+  --destructive: #ef5350;
+  --destructive-foreground: #ffffff;
+  --border: #2c2c2c;
+  --ring: #4dabf7;
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-success: #4caf50;
+  --color-success-light: #66bb6a;
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-dark: #1e1e1e;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hide scrollbar on mobile but keep functionality */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 2px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}

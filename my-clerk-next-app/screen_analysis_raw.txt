@@ -1,0 +1,1617 @@
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.42 PM.jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=38.4, colors=['(12,13,17)', '(42,104,177)', '(16,17,21)']
+y=38: BRIGHT_LINE avg=31.1
+y=40: STATE TRANSITION ->D, bright=22.2, colors=['(12,13,17)', '(0,36,83)', '(19,20,24)']
+y=128: STATE TRANSITION ->L, bright=41.1, colors=['(12,13,17)', '(121,122,124)', '(12,13,17)']
+y=130: BRIGHT_LINE avg=74.2
+y=132: BRIGHT_LINE avg=57.6
+y=134: BRIGHT_LINE avg=52.1
+y=136: BRIGHT_LINE avg=69.3
+y=138: BRIGHT_LINE avg=74.2
+y=140: STATE TRANSITION ->D, bright=15.8, colors=['(12,13,17)', '(20,21,23)', '(12,13,17)']
+y=202: STATE TRANSITION ->L, bright=33.8, colors=['(12,13,17)', '(12,13,17)', '(94,95,99)']
+y=204: BRIGHT_LINE avg=98.2
+y=206: BRIGHT_LINE avg=101.0
+y=208: BRIGHT_LINE avg=48.9
+y=210: BRIGHT_LINE avg=47.4
+y=212: BRIGHT_LINE avg=45.9
+y=214: BRIGHT_LINE avg=53.9
+y=216: BRIGHT_LINE avg=108.9
+y=218: BRIGHT_LINE avg=110.2
+y=220: BRIGHT_LINE avg=92.7
+y=222: BRIGHT_LINE avg=92.9
+y=224: BRIGHT_LINE avg=106.0
+y=226: BRIGHT_LINE avg=88.8
+y=228: STATE TRANSITION ->D, bright=15.0, colors=['(12,13,17)', '(12,13,17)', '(13,14,18)']
+y=276: STATE TRANSITION ->L, bright=129.0, colors=['(12,13,17)', '(236,237,241)', '(18,19,23)']
+y=278: STATE TRANSITION ->D, bright=21.2, colors=['(12,13,17)', '(48,49,53)', '(17,18,22)']
+y=284: STATE TRANSITION ->L, bright=26.0, colors=['(12,13,17)', '(44,45,49)', '(12,13,17)']
+y=286: BRIGHT_LINE avg=102.2
+y=288: BRIGHT_LINE avg=81.8
+y=290: BRIGHT_LINE avg=43.2
+y=292: STATE TRANSITION ->D, bright=13.5, colors=['(12,13,17)', '(17,18,22)', '(13,14,18)']
+y=334: STATE TRANSITION ->L, bright=44.2, colors=['(12,13,17)', '(130,135,139)', '(12,13,17)']
+y=336: BRIGHT_LINE avg=54.2
+y=338: STATE TRANSITION ->D, bright=23.7, colors=['(12,13,17)', '(49,53,56)', '(12,13,17)']
+y=344: STATE TRANSITION ->L, bright=44.7, colors=['(12,13,17)', '(133,137,140)', '(12,13,17)']
+y=346: STATE TRANSITION ->D, bright=14.7, colors=['(12,13,17)', '(13,17,20)', '(12,13,17)']
+y=360: STATE TRANSITION ->L, bright=32.3, colors=['(12,13,17)', '(28,31,38)', '(28,31,38)']
+y=362: BRIGHT_LINE avg=31.3
+y=364: BRIGHT_LINE avg=30.3
+y=366: BRIGHT_LINE avg=29.7
+y=368: BRIGHT_LINE avg=30.7
+y=370: BRIGHT_LINE avg=30.7
+y=372: BRIGHT_LINE avg=30.7
+y=374: BRIGHT_LINE avg=30.7
+y=376: BRIGHT_LINE avg=30.7
+y=378: BRIGHT_LINE avg=30.7
+y=380: BRIGHT_LINE avg=30.7
+y=382: BRIGHT_LINE avg=30.7
+y=384: BRIGHT_LINE avg=30.6
+y=386: BRIGHT_LINE avg=30.4
+y=388: BRIGHT_LINE avg=30.6
+y=390: BRIGHT_LINE avg=30.6
+y=392: BRIGHT_LINE avg=29.1
+y=394: BRIGHT_LINE avg=53.8
+y=396: STATE TRANSITION ->D, bright=24.7, colors=['(12,13,17)', '(0,5,15)', '(25,29,38)']
+y=398: STATE TRANSITION ->L, bright=31.0, colors=['(12,13,17)', '(23,32,41)', '(25,29,38)']
+y=400: BRIGHT_LINE avg=45.4
+y=402: BRIGHT_LINE avg=32.2
+y=404: BRIGHT_LINE avg=27.7
+y=406: BRIGHT_LINE avg=54.7
+y=408: BRIGHT_LINE avg=30.7
+y=410: BRIGHT_LINE avg=30.7
+y=412: BRIGHT_LINE avg=30.7
+y=414: BRIGHT_LINE avg=30.7
+y=416: BRIGHT_LINE avg=30.7
+y=418: BRIGHT_LINE avg=30.7
+y=420: BRIGHT_LINE avg=30.7
+y=422: BRIGHT_LINE avg=30.7
+y=424: BRIGHT_LINE avg=30.7
+y=426: BRIGHT_LINE avg=30.7
+y=428: BRIGHT_LINE avg=30.7
+y=430: BRIGHT_LINE avg=30.7
+y=432: BRIGHT_LINE avg=31.2
+y=434: BRIGHT_LINE avg=34.0
+y=436: STATE TRANSITION ->D, bright=11.0, colors=['(12,13,17)', '(9,10,14)', '(9,10,14)']
+y=466: STATE TRANSITION ->L, bright=35.4, colors=['(12,13,17)', '(70,74,77)', '(38,39,43)']
+y=468: BRIGHT_LINE avg=71.9
+y=470: BRIGHT_LINE avg=62.4
+y=472: BRIGHT_LINE avg=45.4
+y=474: BRIGHT_LINE avg=37.9
+y=476: BRIGHT_LINE avg=38.2
+y=478: BRIGHT_LINE avg=51.2
+y=480: BRIGHT_LINE avg=77.0
+y=482: BRIGHT_LINE avg=47.8
+y=484: STATE TRANSITION ->D, bright=17.0, colors=['(12,13,17)', '(24,25,29)', '(12,13,17)']
+y=500: STATE TRANSITION ->L, bright=37.7, colors=['(12,13,17)', '(34,37,42)', '(34,37,42)']
+y=502: BRIGHT_LINE avg=27.7
+y=504: BRIGHT_LINE avg=29.7
+y=506: BRIGHT_LINE avg=29.7
+y=508: BRIGHT_LINE avg=29.7
+y=510: BRIGHT_LINE avg=29.7
+y=512: BRIGHT_LINE avg=30.6
+y=514: BRIGHT_LINE avg=30.7
+y=516: BRIGHT_LINE avg=30.7
+y=518: BRIGHT_LINE avg=30.7
+y=520: BRIGHT_LINE avg=30.7
+y=522: BRIGHT_LINE avg=30.7
+y=524: BRIGHT_LINE avg=30.7
+y=526: BRIGHT_LINE avg=30.7
+y=528: BRIGHT_LINE avg=28.3
+y=530: BRIGHT_LINE avg=47.7
+y=532: BRIGHT_LINE avg=30.6
+y=534: BRIGHT_LINE avg=70.8
+y=536: BRIGHT_LINE avg=40.7
+y=538: BRIGHT_LINE avg=36.4
+y=540: BRIGHT_LINE avg=87.3
+y=542: BRIGHT_LINE avg=45.6
+y=544: BRIGHT_LINE avg=52.2
+y=546: BRIGHT_LINE avg=74.2
+y=548: BRIGHT_LINE avg=38.2
+y=550: BRIGHT_LINE avg=29.7
+y=552: BRIGHT_LINE avg=30.7
+y=554: BRIGHT_LINE avg=30.7
+y=556: BRIGHT_LINE avg=30.7
+y=558: BRIGHT_LINE avg=30.7
+y=560: BRIGHT_LINE avg=30.2
+y=562: BRIGHT_LINE avg=29.7
+y=564: BRIGHT_LINE avg=29.7
+y=566: BRIGHT_LINE avg=29.7
+y=568: BRIGHT_LINE avg=29.7
+y=570: BRIGHT_LINE avg=30.7
+y=572: BRIGHT_LINE avg=31.7
+y=574: BRIGHT_LINE avg=32.7
+y=576: STATE TRANSITION ->D, bright=13.9, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=598: STATE TRANSITION ->L, bright=97.0, colors=['(12,13,17)', '(95,96,100)', '(95,96,100)']
+y=600: BRIGHT_LINE avg=117.0
+y=602: BRIGHT_LINE avg=117.0
+y=604: BRIGHT_LINE avg=117.0
+y=606: BRIGHT_LINE avg=117.0
+y=608: BRIGHT_LINE avg=117.0
+y=610: BRIGHT_LINE avg=117.0
+y=612: BRIGHT_LINE avg=117.0
+y=614: BRIGHT_LINE avg=117.0
+y=616: BRIGHT_LINE avg=117.0
+y=618: BRIGHT_LINE avg=117.0
+y=620: BRIGHT_LINE avg=117.0
+y=622: BRIGHT_LINE avg=117.0
+y=624: BRIGHT_LINE avg=117.0
+y=626: BRIGHT_LINE avg=117.0
+y=628: BRIGHT_LINE avg=117.0
+y=630: BRIGHT_LINE avg=117.0
+y=632: BRIGHT_LINE avg=119.0
+y=634: BRIGHT_LINE avg=114.8
+y=636: BRIGHT_LINE avg=109.5
+y=638: BRIGHT_LINE avg=107.0
+y=640: BRIGHT_LINE avg=107.5
+y=642: BRIGHT_LINE avg=117.8
+y=644: BRIGHT_LINE avg=115.0
+y=646: BRIGHT_LINE avg=109.8
+y=648: BRIGHT_LINE avg=117.0
+y=650: BRIGHT_LINE avg=117.0
+y=652: BRIGHT_LINE avg=117.0
+y=654: BRIGHT_LINE avg=117.0
+y=656: BRIGHT_LINE avg=117.0
+y=658: BRIGHT_LINE avg=117.0
+y=660: BRIGHT_LINE avg=117.0
+y=662: BRIGHT_LINE avg=117.0
+y=664: BRIGHT_LINE avg=117.0
+y=666: BRIGHT_LINE avg=117.0
+y=668: BRIGHT_LINE avg=117.0
+y=670: BRIGHT_LINE avg=117.0
+y=672: BRIGHT_LINE avg=115.0
+y=674: BRIGHT_LINE avg=119.0
+y=676: STATE TRANSITION ->D, bright=17.0, colors=['(12,13,17)', '(15,16,20)', '(15,16,20)']
+y=728: STATE TRANSITION ->L, bright=35.2, colors=['(12,13,17)', '(20,23,28)', '(25,29,32)']
+y=730: BRIGHT_LINE avg=118.8
+y=732: BRIGHT_LINE avg=118.2
+y=734: BRIGHT_LINE avg=129.9
+y=736: BRIGHT_LINE avg=113.6
+y=738: BRIGHT_LINE avg=79.9
+y=740: BRIGHT_LINE avg=108.7
+y=742: STATE TRANSITION ->D, bright=23.7, colors=['(12,13,17)', '(20,23,28)', '(26,30,33)']
+y=754: STATE TRANSITION ->L, bright=56.4, colors=['(12,13,17)', '(19,23,26)', '(20,24,27)']
+y=756: BRIGHT_LINE avg=31.7
+y=758: BRIGHT_LINE avg=26.7
+y=760: STATE TRANSITION ->D, bright=19.7, colors=['(12,13,17)', '(16,20,23)', '(18,22,25)']
+y=762: STATE TRANSITION ->L, bright=70.4, colors=['(12,13,17)', '(22,26,29)', '(17,21,24)']
+y=764: BRIGHT_LINE avg=36.9
+y=766: BRIGHT_LINE avg=34.9
+y=768: BRIGHT_LINE avg=56.2
+y=770: BRIGHT_LINE avg=31.4
+y=772: STATE TRANSITION ->D, bright=24.7, colors=['(12,13,17)', '(19,22,27)', '(22,25,30)']
+y=1578: STATE TRANSITION ->L, bright=28.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=51.5
+y=1582: BRIGHT_LINE avg=50.0
+y=1584: BRIGHT_LINE avg=49.0
+y=1586: STATE TRANSITION ->D, bright=18.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.43 PM (1).jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=38.4, colors=['(12,13,17)', '(42,104,177)', '(16,17,21)']
+y=38: BRIGHT_LINE avg=31.1
+y=40: STATE TRANSITION ->D, bright=22.2, colors=['(12,13,17)', '(0,36,83)', '(19,20,24)']
+y=134: STATE TRANSITION ->L, bright=33.2, colors=['(12,13,17)', '(89,90,94)', '(12,13,17)']
+y=136: STATE TRANSITION ->D, bright=16.0, colors=['(12,13,17)', '(14,15,19)', '(18,19,23)']
+y=138: STATE TRANSITION ->L, bright=33.8, colors=['(12,13,17)', '(14,15,19)', '(89,90,94)']
+y=140: BRIGHT_LINE avg=66.2
+y=142: BRIGHT_LINE avg=42.0
+y=144: BRIGHT_LINE avg=36.8
+y=146: STATE TRANSITION ->D, bright=11.3, colors=['(12,13,17)', '(2,3,7)', '(12,13,15)']
+y=154: STATE TRANSITION ->L, bright=32.8, colors=['(12,13,17)', '(84,85,89)', '(16,17,19)']
+y=156: STATE TRANSITION ->D, bright=12.8, colors=['(12,13,17)', '(2,3,7)', '(18,19,21)']
+y=234: STATE TRANSITION ->L, bright=43.7, colors=['(12,13,17)', '(126,133,139)', '(12,13,17)']
+y=236: STATE TRANSITION ->D, bright=19.2, colors=['(12,13,17)', '(28,35,41)', '(12,13,17)']
+y=374: STATE TRANSITION ->L, bright=60.1, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=376: STATE TRANSITION ->D, bright=24.7, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=380: STATE TRANSITION ->L, bright=73.3, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=382: STATE TRANSITION ->D, bright=14.4, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=386: STATE TRANSITION ->L, bright=70.3, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=388: STATE TRANSITION ->D, bright=25.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=420: STATE TRANSITION ->L, bright=47.5, colors=['(12,13,17)', '(18,19,23)', '(36,39,44)']
+y=422: STATE TRANSITION ->D, bright=24.0, colors=['(12,13,17)', '(9,10,14)', '(57,60,65)']
+y=430: STATE TRANSITION ->L, bright=27.5, colors=['(12,13,17)', '(12,13,17)', '(48,51,56)']
+y=432: BRIGHT_LINE avg=80.8
+y=434: STATE TRANSITION ->D, bright=8.8, colors=['(12,13,17)', '(12,13,17)', '(2,3,7)']
+y=452: STATE TRANSITION ->L, bright=27.2, colors=['(12,13,17)', '(14,15,19)', '(9,12,17)']
+y=454: BRIGHT_LINE avg=48.5
+y=456: BRIGHT_LINE avg=25.8
+y=458: STATE TRANSITION ->D, bright=14.3, colors=['(12,13,17)', '(14,15,19)', '(0,2,7)']
+y=462: STATE TRANSITION ->L, bright=76.5, colors=['(12,13,17)', '(14,15,19)', '(142,145,150)']
+y=464: BRIGHT_LINE avg=51.2
+y=466: STATE TRANSITION ->D, bright=11.5, colors=['(12,13,17)', '(11,12,16)', '(10,11,15)']
+y=486: STATE TRANSITION ->L, bright=61.8, colors=['(12,13,17)', '(12,13,17)', '(20,23,28)']
+y=488: BRIGHT_LINE avg=42.3
+y=490: BRIGHT_LINE avg=28.6
+y=492: STATE TRANSITION ->D, bright=23.3, colors=['(12,13,17)', '(12,13,17)', '(50,53,58)']
+y=494: STATE TRANSITION ->L, bright=38.3, colors=['(12,13,17)', '(12,13,17)', '(18,21,26)']
+y=496: BRIGHT_LINE avg=47.2
+y=498: BRIGHT_LINE avg=35.2
+y=500: STATE TRANSITION ->D, bright=11.5, colors=['(12,13,17)', '(12,13,17)', '(10,11,15)']
+y=616: STATE TRANSITION ->L, bright=48.5, colors=['(12,13,17)', '(112,115,122)', '(5,6,10)']
+y=618: BRIGHT_LINE avg=53.5
+y=620: BRIGHT_LINE avg=29.2
+y=622: STATE TRANSITION ->D, bright=22.1, colors=['(12,13,17)', '(0,0,9)', '(5,6,10)']
+y=624: STATE TRANSITION ->L, bright=25.3, colors=['(12,13,17)', '(7,10,17)', '(13,16,21)']
+y=626: STATE TRANSITION ->D, bright=21.7, colors=['(12,13,17)', '(0,3,8)', '(8,11,16)']
+y=628: STATE TRANSITION ->L, bright=26.2, colors=['(12,13,17)', '(4,7,12)', '(6,9,14)']
+y=630: BRIGHT_LINE avg=48.4
+y=632: STATE TRANSITION ->D, bright=13.7, colors=['(12,13,17)', '(10,13,18)', '(10,13,18)']
+y=688: STATE TRANSITION ->L, bright=68.8, colors=['(12,13,17)', '(231,232,236)', '(12,13,17)']
+y=690: BRIGHT_LINE avg=72.5
+y=692: BRIGHT_LINE avg=70.0
+y=694: BRIGHT_LINE avg=69.8
+y=696: BRIGHT_LINE avg=74.0
+y=698: BRIGHT_LINE avg=69.2
+y=700: BRIGHT_LINE avg=70.0
+y=702: BRIGHT_LINE avg=72.0
+y=704: BRIGHT_LINE avg=49.8
+y=706: STATE TRANSITION ->D, bright=10.8, colors=['(12,13,17)', '(0,0,4)', '(12,13,17)']
+y=732: STATE TRANSITION ->L, bright=39.0, colors=['(12,13,17)', '(37,38,42)', '(37,38,42)']
+y=734: STATE TRANSITION ->D, bright=13.0, colors=['(12,13,17)', '(11,12,16)', '(11,12,16)']
+y=770: STATE TRANSITION ->L, bright=67.2, colors=['(12,13,17)', '(223,224,228)', '(14,15,19)']
+y=772: BRIGHT_LINE avg=66.2
+y=774: BRIGHT_LINE avg=69.2
+y=776: BRIGHT_LINE avg=68.8
+y=778: BRIGHT_LINE avg=81.5
+y=780: BRIGHT_LINE avg=98.8
+y=782: BRIGHT_LINE avg=83.8
+y=784: BRIGHT_LINE avg=72.0
+y=786: BRIGHT_LINE avg=58.0
+y=788: STATE TRANSITION ->D, bright=16.2, colors=['(12,13,17)', '(24,25,29)', '(9,10,14)']
+y=814: STATE TRANSITION ->L, bright=38.0, colors=['(12,13,17)', '(36,37,41)', '(36,37,41)']
+y=816: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=856: STATE TRANSITION ->L, bright=72.8, colors=['(12,13,17)', '(247,248,252)', '(12,13,17)']
+y=858: BRIGHT_LINE avg=55.2
+y=860: BRIGHT_LINE avg=27.5
+y=862: BRIGHT_LINE avg=31.2
+y=864: BRIGHT_LINE avg=55.5
+y=866: BRIGHT_LINE avg=64.2
+y=868: STATE TRANSITION ->D, bright=18.0, colors=['(12,13,17)', '(28,29,33)', '(12,13,17)']
+y=896: STATE TRANSITION ->L, bright=28.0, colors=['(12,13,17)', '(26,27,31)', '(26,27,31)']
+y=898: STATE TRANSITION ->D, bright=15.0, colors=['(12,13,17)', '(13,14,18)', '(13,14,18)']
+y=946: STATE TRANSITION ->L, bright=56.2, colors=['(12,13,17)', '(181,182,186)', '(12,13,17)']
+y=948: BRIGHT_LINE avg=68.8
+y=950: BRIGHT_LINE avg=45.0
+y=952: STATE TRANSITION ->D, bright=23.8, colors=['(12,13,17)', '(51,52,56)', '(12,13,17)']
+y=980: STATE TRANSITION ->L, bright=36.0, colors=['(12,13,17)', '(34,35,39)', '(34,35,39)']
+y=982: STATE TRANSITION ->D, bright=16.0, colors=['(12,13,17)', '(14,15,19)', '(14,15,19)']
+y=1578: STATE TRANSITION ->L, bright=28.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=51.5
+y=1582: BRIGHT_LINE avg=50.0
+y=1584: BRIGHT_LINE avg=49.0
+y=1586: STATE TRANSITION ->D, bright=18.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.43 PM (2).jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=38.4, colors=['(12,13,17)', '(41,102,191)', '(13,14,16)']
+y=38: BRIGHT_LINE avg=32.7
+y=40: BRIGHT_LINE avg=31.2
+y=42: BRIGHT_LINE avg=27.6
+y=44: STATE TRANSITION ->D, bright=16.2, colors=['(12,13,17)', '(3,18,49)', '(12,13,15)']
+y=46: STATE TRANSITION ->L, bright=25.4, colors=['(12,13,17)', '(31,56,97)', '(11,12,14)']
+y=48: BRIGHT_LINE avg=32.3
+y=50: BRIGHT_LINE avg=28.8
+y=52: STATE TRANSITION ->D, bright=17.2, colors=['(12,13,17)', '(11,27,43)', '(12,13,17)']
+y=112: STATE TRANSITION ->L, bright=54.2, colors=['(12,13,17)', '(12,13,17)', '(173,174,178)']
+y=114: BRIGHT_LINE avg=71.2
+y=116: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=120: STATE TRANSITION ->L, bright=39.0, colors=['(12,13,17)', '(12,13,17)', '(112,113,117)']
+y=122: BRIGHT_LINE avg=72.2
+y=124: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=130: STATE TRANSITION ->L, bright=70.0, colors=['(12,13,17)', '(12,13,17)', '(236,237,241)']
+y=132: BRIGHT_LINE avg=55.8
+y=134: STATE TRANSITION ->D, bright=10.8, colors=['(12,13,17)', '(12,13,17)', '(0,0,4)']
+y=166: STATE TRANSITION ->L, bright=73.0, colors=['(29,107,83)', '(29,107,83)', '(29,107,83)']
+y=168: BRIGHT_LINE avg=112.7
+y=170: BRIGHT_LINE avg=109.7
+y=172: BRIGHT_LINE avg=109.0
+y=174: BRIGHT_LINE avg=109.3
+y=176: BRIGHT_LINE avg=109.7
+y=178: BRIGHT_LINE avg=109.7
+y=180: BRIGHT_LINE avg=109.7
+y=182: BRIGHT_LINE avg=109.7
+y=184: BRIGHT_LINE avg=109.7
+y=186: BRIGHT_LINE avg=109.7
+y=188: BRIGHT_LINE avg=109.7
+y=190: BRIGHT_LINE avg=109.7
+y=192: BRIGHT_LINE avg=143.0
+y=194: BRIGHT_LINE avg=123.5
+y=196: BRIGHT_LINE avg=142.7
+y=198: BRIGHT_LINE avg=187.3
+y=200: BRIGHT_LINE avg=202.3
+y=202: BRIGHT_LINE avg=194.2
+y=204: BRIGHT_LINE avg=169.7
+y=206: BRIGHT_LINE avg=189.2
+y=208: BRIGHT_LINE avg=204.5
+y=210: BRIGHT_LINE avg=108.1
+y=212: BRIGHT_LINE avg=106.9
+y=214: BRIGHT_LINE avg=109.7
+y=216: BRIGHT_LINE avg=107.7
+y=218: BRIGHT_LINE avg=107.6
+y=220: BRIGHT_LINE avg=109.1
+y=222: BRIGHT_LINE avg=111.3
+y=224: BRIGHT_LINE avg=112.5
+y=226: BRIGHT_LINE avg=132.8
+y=228: BRIGHT_LINE avg=145.1
+y=230: BRIGHT_LINE avg=125.0
+y=232: BRIGHT_LINE avg=137.8
+y=234: BRIGHT_LINE avg=130.8
+y=236: BRIGHT_LINE avg=165.2
+y=238: BRIGHT_LINE avg=131.6
+y=240: BRIGHT_LINE avg=110.2
+y=242: BRIGHT_LINE avg=109.7
+y=244: BRIGHT_LINE avg=109.7
+y=246: BRIGHT_LINE avg=109.7
+y=248: BRIGHT_LINE avg=109.7
+y=250: BRIGHT_LINE avg=109.7
+y=252: BRIGHT_LINE avg=109.7
+y=254: BRIGHT_LINE avg=109.7
+y=256: BRIGHT_LINE avg=113.2
+y=258: BRIGHT_LINE avg=110.7
+y=260: BRIGHT_LINE avg=97.7
+y=262: STATE TRANSITION ->D, bright=15.3, colors=['(4,23,19)', '(4,23,19)', '(4,23,19)']
+y=292: STATE TRANSITION ->L, bright=52.5, colors=['(12,13,17)', '(8,11,16)', '(16,19,24)']
+y=294: STATE TRANSITION ->D, bright=10.5, colors=['(12,13,17)', '(12,15,20)', '(7,10,15)']
+y=324: STATE TRANSITION ->L, bright=26.3, colors=['(12,13,17)', '(13,16,21)', '(57,60,65)']
+y=326: BRIGHT_LINE avg=30.4
+y=328: BRIGHT_LINE avg=55.3
+y=330: BRIGHT_LINE avg=57.3
+y=332: BRIGHT_LINE avg=59.6
+y=334: BRIGHT_LINE avg=59.8
+y=336: BRIGHT_LINE avg=46.8
+y=338: STATE TRANSITION ->D, bright=9.0, colors=['(12,13,17)', '(4,5,9)', '(0,1,5)']
+y=396: STATE TRANSITION ->L, bright=25.2, colors=['(12,13,17)', '(20,23,28)', '(26,29,34)']
+y=398: STATE TRANSITION ->D, bright=23.2, colors=['(12,13,17)', '(20,23,28)', '(18,21,26)']
+y=400: STATE TRANSITION ->L, bright=54.4, colors=['(12,13,17)', '(20,23,28)', '(143,147,150)']
+y=402: BRIGHT_LINE avg=71.4
+y=404: BRIGHT_LINE avg=36.4
+y=406: BRIGHT_LINE avg=28.7
+y=408: BRIGHT_LINE avg=46.9
+y=410: BRIGHT_LINE avg=80.4
+y=412: BRIGHT_LINE avg=43.4
+y=414: STATE TRANSITION ->D, bright=22.2, colors=['(12,13,17)', '(20,23,28)', '(14,18,21)']
+y=416: STATE TRANSITION ->L, bright=59.9, colors=['(12,13,17)', '(20,23,28)', '(165,168,173)']
+y=418: BRIGHT_LINE avg=48.4
+y=420: STATE TRANSITION ->D, bright=24.9, colors=['(12,13,17)', '(20,23,28)', '(25,28,33)']
+y=422: STATE TRANSITION ->L, bright=26.4, colors=['(12,13,17)', '(20,23,28)', '(31,34,39)']
+y=424: STATE TRANSITION ->D, bright=21.7, colors=['(12,13,17)', '(20,23,28)', '(12,15,20)']
+y=434: STATE TRANSITION ->L, bright=40.1, colors=['(12,13,17)', '(20,23,28)', '(84,89,95)']
+y=436: BRIGHT_LINE avg=28.3
+y=438: STATE TRANSITION ->D, bright=20.6, colors=['(12,13,17)', '(20,23,28)', '(6,11,17)']
+y=442: STATE TRANSITION ->L, bright=34.1, colors=['(12,13,17)', '(20,23,28)', '(60,65,71)']
+y=444: BRIGHT_LINE avg=35.8
+y=446: BRIGHT_LINE avg=25.6
+y=448: STATE TRANSITION ->D, bright=23.7, colors=['(12,13,17)', '(20,23,28)', '(20,23,28)']
+y=492: STATE TRANSITION ->L, bright=40.3, colors=['(12,13,17)', '(36,41,44)', '(36,41,44)']
+y=494: BRIGHT_LINE avg=31.3
+y=496: BRIGHT_LINE avg=30.2
+y=498: BRIGHT_LINE avg=30.3
+y=500: BRIGHT_LINE avg=30.3
+y=502: BRIGHT_LINE avg=30.3
+y=504: BRIGHT_LINE avg=30.3
+y=506: BRIGHT_LINE avg=30.3
+y=508: BRIGHT_LINE avg=30.3
+y=510: BRIGHT_LINE avg=30.3
+y=512: BRIGHT_LINE avg=30.3
+y=514: BRIGHT_LINE avg=30.3
+y=516: BRIGHT_LINE avg=30.3
+y=518: BRIGHT_LINE avg=30.3
+y=520: BRIGHT_LINE avg=29.3
+y=522: STATE TRANSITION ->D, bright=24.8, colors=['(12,13,17)', '(10,15,21)', '(18,23,29)']
+y=524: STATE TRANSITION ->L, bright=30.3, colors=['(12,13,17)', '(25,30,36)', '(25,30,36)']
+y=526: BRIGHT_LINE avg=30.6
+y=528: BRIGHT_LINE avg=47.3
+y=530: BRIGHT_LINE avg=33.1
+y=532: BRIGHT_LINE avg=28.1
+y=534: BRIGHT_LINE avg=30.6
+y=536: BRIGHT_LINE avg=30.1
+y=538: BRIGHT_LINE avg=44.1
+y=540: BRIGHT_LINE avg=33.6
+y=542: BRIGHT_LINE avg=32.1
+y=544: BRIGHT_LINE avg=30.3
+y=546: BRIGHT_LINE avg=30.3
+y=548: BRIGHT_LINE avg=30.3
+y=550: BRIGHT_LINE avg=30.3
+y=552: BRIGHT_LINE avg=30.3
+y=554: BRIGHT_LINE avg=30.3
+y=556: BRIGHT_LINE avg=30.3
+y=558: BRIGHT_LINE avg=30.3
+y=560: BRIGHT_LINE avg=32.3
+y=562: BRIGHT_LINE avg=30.3
+y=564: BRIGHT_LINE avg=30.3
+y=566: BRIGHT_LINE avg=35.7
+y=568: STATE TRANSITION ->D, bright=13.7, colors=['(12,13,17)', '(10,13,18)', '(10,13,18)']
+y=588: STATE TRANSITION ->L, bright=29.8, colors=['(12,13,17)', '(12,13,17)', '(31,32,36)']
+y=590: STATE TRANSITION ->D, bright=18.2, colors=['(12,13,17)', '(12,13,17)', '(21,22,26)']
+y=604: STATE TRANSITION ->L, bright=35.8, colors=['(12,13,17)', '(12,13,17)', '(17,20,25)']
+y=606: STATE TRANSITION ->D, bright=22.8, colors=['(12,13,17)', '(12,13,17)', '(17,20,25)']
+y=610: STATE TRANSITION ->L, bright=43.9, colors=['(12,13,17)', '(38,39,41)', '(28,31,36)']
+y=612: BRIGHT_LINE avg=38.9
+y=614: BRIGHT_LINE avg=37.4
+y=616: BRIGHT_LINE avg=34.9
+y=618: BRIGHT_LINE avg=36.7
+y=620: STATE TRANSITION ->D, bright=22.7, colors=['(12,13,17)', '(11,12,14)', '(17,20,25)']
+y=634: STATE TRANSITION ->L, bright=29.5, colors=['(12,13,17)', '(12,13,17)', '(29,32,37)']
+y=636: STATE TRANSITION ->D, bright=14.8, colors=['(12,13,17)', '(12,13,17)', '(8,11,16)']
+y=678: STATE TRANSITION ->L, bright=66.8, colors=['(12,13,17)', '(141,142,146)', '(15,16,20)']
+y=680: BRIGHT_LINE avg=53.8
+y=682: BRIGHT_LINE avg=68.5
+y=684: BRIGHT_LINE avg=98.8
+y=686: BRIGHT_LINE avg=66.5
+y=688: BRIGHT_LINE avg=38.5
+y=690: BRIGHT_LINE avg=41.2
+y=692: STATE TRANSITION ->D, bright=16.0, colors=['(12,13,17)', '(16,17,21)', '(8,9,13)']
+y=714: STATE TRANSITION ->L, bright=25.6, colors=['(12,13,17)', '(22,23,27)', '(11,12,16)']
+y=716: STATE TRANSITION ->D, bright=22.8, colors=['(12,13,17)', '(25,26,30)', '(15,16,20)']
+y=722: STATE TRANSITION ->L, bright=27.8, colors=['(12,13,17)', '(66,67,71)', '(12,13,17)']
+y=724: STATE TRANSITION ->D, bright=15.5, colors=['(12,13,17)', '(23,24,28)', '(12,13,17)']
+y=772: STATE TRANSITION ->L, bright=44.0, colors=['(12,13,17)', '(5,6,10)', '(135,136,140)']
+y=774: BRIGHT_LINE avg=27.2
+y=776: BRIGHT_LINE avg=46.2
+y=778: BRIGHT_LINE avg=47.2
+y=780: BRIGHT_LINE avg=79.5
+y=782: BRIGHT_LINE avg=66.2
+y=784: BRIGHT_LINE avg=78.5
+y=786: BRIGHT_LINE avg=54.3
+y=788: BRIGHT_LINE avg=57.0
+y=790: STATE TRANSITION ->D, bright=15.2, colors=['(12,13,17)', '(16,17,21)', '(21,22,26)']
+y=812: STATE TRANSITION ->L, bright=34.8, colors=['(12,13,17)', '(58,59,63)', '(29,30,34)']
+y=814: BRIGHT_LINE avg=30.2
+y=816: BRIGHT_LINE avg=58.8
+y=818: BRIGHT_LINE avg=51.8
+y=820: BRIGHT_LINE avg=43.2
+y=822: STATE TRANSITION ->D, bright=18.8, colors=['(12,13,17)', '(28,29,33)', '(12,13,17)']
+y=874: STATE TRANSITION ->L, bright=40.0, colors=['(12,13,17)', '(125,126,130)', '(13,14,18)']
+y=876: BRIGHT_LINE avg=50.0
+y=878: BRIGHT_LINE avg=64.5
+y=880: BRIGHT_LINE avg=75.2
+y=882: BRIGHT_LINE avg=71.5
+y=884: BRIGHT_LINE avg=56.8
+y=886: BRIGHT_LINE avg=47.5
+y=888: STATE TRANSITION ->D, bright=20.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=910: STATE TRANSITION ->L, bright=28.8, colors=['(12,13,17)', '(22,23,27)', '(18,19,23)']
+y=912: STATE TRANSITION ->D, bright=22.9, colors=['(12,13,17)', '(19,20,24)', '(12,13,17)']
+y=970: STATE TRANSITION ->L, bright=49.5, colors=['(12,13,17)', '(0,1,5)', '(14,15,19)']
+y=972: BRIGHT_LINE avg=59.5
+y=974: BRIGHT_LINE avg=74.8
+y=976: BRIGHT_LINE avg=94.8
+y=978: BRIGHT_LINE avg=83.5
+y=980: BRIGHT_LINE avg=64.0
+y=982: BRIGHT_LINE avg=61.0
+y=984: BRIGHT_LINE avg=63.8
+y=986: BRIGHT_LINE avg=61.0
+y=988: BRIGHT_LINE avg=32.5
+y=990: STATE TRANSITION ->D, bright=17.5, colors=['(12,13,17)', '(10,11,15)', '(13,14,18)']
+y=1006: STATE TRANSITION ->L, bright=25.5, colors=['(12,13,17)', '(46,47,51)', '(12,13,17)']
+y=1008: BRIGHT_LINE avg=34.3
+y=1010: BRIGHT_LINE avg=40.1
+y=1012: BRIGHT_LINE avg=37.1
+y=1014: BRIGHT_LINE avg=29.3
+y=1016: BRIGHT_LINE avg=41.8
+y=1018: BRIGHT_LINE avg=34.8
+y=1020: STATE TRANSITION ->D, bright=15.6, colors=['(12,13,17)', '(12,13,17)', '(16,20,23)']
+y=1070: STATE TRANSITION ->L, bright=31.0, colors=['(12,13,17)', '(77,78,82)', '(12,13,17)']
+y=1072: BRIGHT_LINE avg=46.8
+y=1074: BRIGHT_LINE avg=43.5
+y=1076: BRIGHT_LINE avg=68.2
+y=1078: BRIGHT_LINE avg=63.8
+y=1080: BRIGHT_LINE avg=42.5
+y=1082: STATE TRANSITION ->D, bright=23.0, colors=['(12,13,17)', '(63,64,68)', '(5,6,10)']
+y=1106: STATE TRANSITION ->L, bright=33.7, colors=['(12,13,17)', '(3,7,10)', '(33,37,40)']
+y=1108: BRIGHT_LINE avg=38.9
+y=1110: BRIGHT_LINE avg=27.9
+y=1112: STATE TRANSITION ->D, bright=23.9, colors=['(12,13,17)', '(38,42,45)', '(5,9,12)']
+y=1166: STATE TRANSITION ->L, bright=45.8, colors=['(12,13,17)', '(9,10,14)', '(142,143,147)']
+y=1168: BRIGHT_LINE avg=28.0
+y=1170: BRIGHT_LINE avg=40.1
+y=1172: BRIGHT_LINE avg=58.0
+y=1174: BRIGHT_LINE avg=72.8
+y=1176: BRIGHT_LINE avg=47.0
+y=1178: BRIGHT_LINE avg=46.8
+y=1180: BRIGHT_LINE avg=32.2
+y=1182: BRIGHT_LINE avg=44.5
+y=1184: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1202: STATE TRANSITION ->L, bright=41.4, colors=['(12,13,17)', '(8,9,13)', '(38,42,45)']
+y=1204: BRIGHT_LINE avg=30.2
+y=1206: BRIGHT_LINE avg=41.2
+y=1208: BRIGHT_LINE avg=46.4
+y=1210: BRIGHT_LINE avg=34.9
+y=1212: BRIGHT_LINE avg=38.9
+y=1214: BRIGHT_LINE avg=42.2
+y=1216: STATE TRANSITION ->D, bright=13.5, colors=['(12,13,17)', '(10,11,15)', '(12,13,17)']
+y=1264: STATE TRANSITION ->L, bright=48.2, colors=['(12,13,17)', '(14,15,19)', '(138,139,143)']
+y=1266: STATE TRANSITION ->D, bright=22.6, colors=['(12,13,17)', '(45,46,50)', '(21,22,26)']
+y=1268: STATE TRANSITION ->L, bright=58.0, colors=['(12,13,17)', '(122,123,127)', '(15,16,20)']
+y=1270: BRIGHT_LINE avg=65.8
+y=1272: BRIGHT_LINE avg=68.8
+y=1274: BRIGHT_LINE avg=46.6
+y=1276: BRIGHT_LINE avg=45.0
+y=1278: BRIGHT_LINE avg=37.2
+y=1280: BRIGHT_LINE avg=44.0
+y=1282: STATE TRANSITION ->D, bright=17.2, colors=['(12,13,17)', '(15,16,20)', '(11,12,16)']
+y=1300: STATE TRANSITION ->L, bright=33.8, colors=['(12,13,17)', '(15,16,20)', '(47,51,54)']
+y=1302: STATE TRANSITION ->D, bright=24.6, colors=['(12,13,17)', '(10,11,15)', '(9,13,16)']
+y=1304: STATE TRANSITION ->L, bright=36.3, colors=['(12,13,17)', '(65,66,70)', '(7,11,14)']
+y=1306: BRIGHT_LINE avg=37.6
+y=1308: BRIGHT_LINE avg=42.1
+y=1310: BRIGHT_LINE avg=34.8
+y=1312: BRIGHT_LINE avg=35.0
+y=1314: STATE TRANSITION ->D, bright=17.8, colors=['(12,13,17)', '(17,18,22)', '(12,13,17)']
+y=1362: STATE TRANSITION ->L, bright=45.2, colors=['(12,13,17)', '(12,13,17)', '(129,130,134)']
+y=1364: BRIGHT_LINE avg=47.0
+y=1366: BRIGHT_LINE avg=72.5
+y=1368: BRIGHT_LINE avg=50.8
+y=1370: BRIGHT_LINE avg=78.0
+y=1372: BRIGHT_LINE avg=63.2
+y=1374: BRIGHT_LINE avg=69.5
+y=1376: BRIGHT_LINE avg=48.8
+y=1378: BRIGHT_LINE avg=39.5
+y=1380: BRIGHT_LINE avg=29.0
+y=1382: STATE TRANSITION ->D, bright=13.2, colors=['(12,13,17)', '(1,2,6)', '(13,14,18)']
+y=1398: STATE TRANSITION ->L, bright=33.7, colors=['(12,13,17)', '(12,13,17)', '(51,55,58)']
+y=1400: STATE TRANSITION ->D, bright=15.9, colors=['(12,13,17)', '(10,11,15)', '(16,20,23)']
+y=1404: STATE TRANSITION ->L, bright=32.7, colors=['(12,13,17)', '(72,73,77)', '(25,29,32)']
+y=1406: BRIGHT_LINE avg=30.4
+y=1408: BRIGHT_LINE avg=29.5
+y=1410: BRIGHT_LINE avg=30.8
+y=1412: BRIGHT_LINE avg=25.5
+y=1414: STATE TRANSITION ->D, bright=13.0, colors=['(12,13,17)', '(14,15,19)', '(9,10,14)']
+y=1460: STATE TRANSITION ->L, bright=30.5, colors=['(12,13,17)', '(3,4,8)', '(50,51,55)']
+y=1462: BRIGHT_LINE avg=74.0
+y=1464: BRIGHT_LINE avg=74.8
+y=1466: BRIGHT_LINE avg=78.5
+y=1468: BRIGHT_LINE avg=102.5
+y=1470: BRIGHT_LINE avg=92.8
+y=1472: BRIGHT_LINE avg=79.8
+y=1474: BRIGHT_LINE avg=77.2
+y=1476: BRIGHT_LINE avg=58.2
+y=1478: BRIGHT_LINE avg=60.2
+y=1480: STATE TRANSITION ->D, bright=12.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1502: STATE TRANSITION ->L, bright=37.8, colors=['(12,13,17)', '(57,58,62)', '(19,20,24)']
+y=1504: BRIGHT_LINE avg=31.5
+y=1506: BRIGHT_LINE avg=35.0
+y=1508: BRIGHT_LINE avg=35.5
+y=1510: BRIGHT_LINE avg=44.5
+y=1512: STATE TRANSITION ->D, bright=13.7, colors=['(12,13,17)', '(12,13,17)', '(10,14,17)']
+y=1534: STATE TRANSITION ->L, bright=28.0, colors=['(26,27,31)', '(26,27,31)', '(26,27,31)']
+y=1536: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1560: STATE TRANSITION ->L, bright=43.8, colors=['(12,13,17)', '(10,11,15)', '(136,137,141)']
+y=1562: BRIGHT_LINE avg=27.0
+y=1564: BRIGHT_LINE avg=43.2
+y=1566: STATE TRANSITION ->D, bright=21.8, colors=['(12,13,17)', '(43,44,48)', '(14,15,19)']
+y=1578: STATE TRANSITION ->L, bright=29.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=52.5
+y=1582: BRIGHT_LINE avg=49.5
+y=1584: BRIGHT_LINE avg=51.0
+y=1586: STATE TRANSITION ->D, bright=17.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.43 PM.jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=37.7, colors=['(12,13,17)', '(40,103,180)', '(13,14,18)']
+y=38: BRIGHT_LINE avg=31.5
+y=40: STATE TRANSITION ->D, bright=22.0, colors=['(12,13,17)', '(0,37,86)', '(17,18,22)']
+y=120: STATE TRANSITION ->L, bright=30.5, colors=['(12,13,17)', '(9,10,14)', '(82,83,87)']
+y=122: BRIGHT_LINE avg=39.5
+y=124: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(15,16,20)', '(5,6,10)']
+y=130: STATE TRANSITION ->L, bright=71.5, colors=['(12,13,17)', '(16,17,21)', '(60,61,65)']
+y=132: BRIGHT_LINE avg=81.5
+y=134: BRIGHT_LINE avg=76.5
+y=136: BRIGHT_LINE avg=27.8
+y=138: BRIGHT_LINE avg=26.2
+y=140: BRIGHT_LINE avg=43.8
+y=142: BRIGHT_LINE avg=32.2
+y=144: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=198: STATE TRANSITION ->L, bright=88.2, colors=['(12,13,17)', '(128,131,136)', '(69,72,77)']
+y=200: BRIGHT_LINE avg=117.7
+y=202: BRIGHT_LINE avg=108.4
+y=204: BRIGHT_LINE avg=96.9
+y=206: BRIGHT_LINE avg=117.9
+y=208: BRIGHT_LINE avg=65.0
+y=210: STATE TRANSITION ->D, bright=8.6, colors=['(12,13,17)', '(6,7,11)', '(0,0,4)']
+y=266: STATE TRANSITION ->L, bright=35.7, colors=['(12,13,17)', '(19,22,27)', '(18,21,26)']
+y=268: BRIGHT_LINE avg=73.2
+y=270: BRIGHT_LINE avg=68.7
+y=272: BRIGHT_LINE avg=129.2
+y=274: BRIGHT_LINE avg=79.7
+y=276: BRIGHT_LINE avg=47.8
+y=278: BRIGHT_LINE avg=77.4
+y=280: STATE TRANSITION ->D, bright=23.7, colors=['(12,13,17)', '(20,23,28)', '(20,23,28)']
+y=288: STATE TRANSITION ->L, bright=25.7, colors=['(12,13,17)', '(17,20,25)', '(20,23,28)']
+y=290: STATE TRANSITION ->D, bright=22.7, colors=['(12,13,17)', '(20,23,28)', '(20,23,28)']
+y=294: STATE TRANSITION ->L, bright=68.7, colors=['(12,13,17)', '(15,18,23)', '(20,23,28)']
+y=296: BRIGHT_LINE avg=73.2
+y=298: BRIGHT_LINE avg=107.2
+y=300: BRIGHT_LINE avg=66.4
+y=302: BRIGHT_LINE avg=91.9
+y=304: BRIGHT_LINE avg=129.7
+y=306: BRIGHT_LINE avg=102.2
+y=308: STATE TRANSITION ->D, bright=21.2, colors=['(12,13,17)', '(14,17,22)', '(17,20,25)']
+y=330: STATE TRANSITION ->L, bright=25.7, colors=['(12,13,17)', '(22,25,30)', '(22,25,30)']
+y=332: STATE TRANSITION ->D, bright=23.7, colors=['(12,13,17)', '(20,23,28)', '(20,23,28)']
+y=384: STATE TRANSITION ->L, bright=56.0, colors=['(12,13,17)', '(127,128,132)', '(60,61,65)']
+y=386: BRIGHT_LINE avg=166.4
+y=388: BRIGHT_LINE avg=139.5
+y=390: BRIGHT_LINE avg=122.2
+y=392: BRIGHT_LINE avg=116.7
+y=394: BRIGHT_LINE avg=108.2
+y=396: BRIGHT_LINE avg=34.8
+y=398: BRIGHT_LINE avg=69.8
+y=400: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(13,12,17)']
+y=416: STATE TRANSITION ->L, bright=73.3, colors=['(12,13,17)', '(97,100,105)', '(48,51,56)']
+y=418: BRIGHT_LINE avg=49.6
+y=420: BRIGHT_LINE avg=46.1
+y=422: BRIGHT_LINE avg=40.3
+y=424: BRIGHT_LINE avg=40.2
+y=426: STATE TRANSITION ->D, bright=24.6, colors=['(12,13,17)', '(35,38,43)', '(0,0,5)']
+y=454: STATE TRANSITION ->L, bright=36.0, colors=['(12,13,17)', '(34,35,39)', '(34,35,39)']
+y=456: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=492: STATE TRANSITION ->L, bright=63.0, colors=['(12,13,17)', '(208,209,213)', '(12,13,17)']
+y=494: BRIGHT_LINE avg=74.2
+y=496: BRIGHT_LINE avg=69.0
+y=498: BRIGHT_LINE avg=71.8
+y=500: BRIGHT_LINE avg=74.2
+y=502: BRIGHT_LINE avg=60.0
+y=504: STATE TRANSITION ->D, bright=17.5, colors=['(12,13,17)', '(26,27,31)', '(12,13,17)']
+y=520: STATE TRANSITION ->L, bright=123.7, colors=['(12,13,17)', '(158,163,166)', '(107,110,115)']
+y=522: BRIGHT_LINE avg=90.6
+y=524: BRIGHT_LINE avg=111.1
+y=526: BRIGHT_LINE avg=100.1
+y=528: BRIGHT_LINE avg=101.6
+y=530: BRIGHT_LINE avg=99.6
+y=532: BRIGHT_LINE avg=100.6
+y=534: BRIGHT_LINE avg=114.8
+y=536: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(12,13,17)', '(10,13,18)']
+y=560: STATE TRANSITION ->L, bright=40.0, colors=['(12,13,17)', '(38,39,43)', '(38,39,43)']
+y=562: STATE TRANSITION ->D, bright=15.0, colors=['(12,13,17)', '(13,14,18)', '(13,14,18)']
+y=598: STATE TRANSITION ->L, bright=31.2, colors=['(12,13,17)', '(81,82,86)', '(12,13,17)']
+y=600: BRIGHT_LINE avg=101.0
+y=602: BRIGHT_LINE avg=101.2
+y=604: BRIGHT_LINE avg=66.5
+y=606: BRIGHT_LINE avg=115.8
+y=608: BRIGHT_LINE avg=101.7
+y=610: BRIGHT_LINE avg=53.1
+y=612: BRIGHT_LINE avg=59.5
+y=614: BRIGHT_LINE avg=29.2
+y=616: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=632: STATE TRANSITION ->L, bright=48.1, colors=['(12,13,17)', '(11,12,16)', '(48,51,56)']
+y=634: BRIGHT_LINE avg=25.3
+y=636: STATE TRANSITION ->D, bright=18.8, colors=['(12,13,17)', '(42,43,47)', '(12,15,20)']
+y=642: STATE TRANSITION ->L, bright=32.6, colors=['(12,13,17)', '(12,13,17)', '(83,87,90)']
+y=644: STATE TRANSITION ->D, bright=12.8, colors=['(12,13,17)', '(12,13,17)', '(3,7,10)']
+y=646: STATE TRANSITION ->L, bright=34.3, colors=['(12,13,17)', '(12,13,17)', '(9,13,16)']
+y=648: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(12,13,17)', '(10,14,17)']
+y=668: STATE TRANSITION ->L, bright=26.0, colors=['(12,13,17)', '(24,25,29)', '(24,25,29)']
+y=670: STATE TRANSITION ->D, bright=16.0, colors=['(12,13,17)', '(14,15,19)', '(14,15,19)']
+y=702: STATE TRANSITION ->L, bright=46.8, colors=['(12,13,17)', '(76,77,81)', '(79,80,84)']
+y=704: BRIGHT_LINE avg=120.5
+y=706: BRIGHT_LINE avg=120.2
+y=708: BRIGHT_LINE avg=125.5
+y=710: BRIGHT_LINE avg=123.2
+y=712: BRIGHT_LINE avg=122.2
+y=714: BRIGHT_LINE avg=122.2
+y=716: BRIGHT_LINE avg=122.0
+y=718: BRIGHT_LINE avg=121.8
+y=720: BRIGHT_LINE avg=96.2
+y=722: STATE TRANSITION ->D, bright=8.3, colors=['(12,13,17)', '(0,0,4)', '(2,3,7)']
+y=734: STATE TRANSITION ->L, bright=43.2, colors=['(12,13,17)', '(128,129,133)', '(12,13,17)']
+y=736: BRIGHT_LINE avg=42.9
+y=738: BRIGHT_LINE avg=50.9
+y=740: BRIGHT_LINE avg=72.7
+y=742: BRIGHT_LINE avg=46.4
+y=744: BRIGHT_LINE avg=73.2
+y=746: BRIGHT_LINE avg=64.7
+y=748: BRIGHT_LINE avg=64.4
+y=750: STATE TRANSITION ->D, bright=12.3, colors=['(12,13,17)', '(16,21,25)', '(0,1,6)']
+y=810: STATE TRANSITION ->L, bright=63.5, colors=['(12,13,17)', '(210,211,215)', '(12,13,17)']
+y=812: BRIGHT_LINE avg=66.2
+y=814: BRIGHT_LINE avg=68.8
+y=816: BRIGHT_LINE avg=72.2
+y=818: BRIGHT_LINE avg=70.5
+y=820: BRIGHT_LINE avg=67.8
+y=822: BRIGHT_LINE avg=71.8
+y=824: BRIGHT_LINE avg=69.8
+y=826: BRIGHT_LINE avg=69.5
+y=828: STATE TRANSITION ->D, bright=22.2, colors=['(12,13,17)', '(45,46,50)', '(12,13,17)']
+y=842: STATE TRANSITION ->L, bright=43.1, colors=['(12,13,17)', '(127,128,132)', '(13,16,21)']
+y=844: BRIGHT_LINE avg=46.6
+y=846: BRIGHT_LINE avg=73.1
+y=848: BRIGHT_LINE avg=75.6
+y=850: BRIGHT_LINE avg=101.2
+y=852: BRIGHT_LINE avg=71.9
+y=854: BRIGHT_LINE avg=65.8
+y=856: BRIGHT_LINE avg=39.4
+y=858: STATE TRANSITION ->D, bright=12.4, colors=['(12,13,17)', '(14,18,21)', '(2,5,10)']
+y=882: STATE TRANSITION ->L, bright=38.0, colors=['(12,13,17)', '(36,37,41)', '(36,37,41)']
+y=884: STATE TRANSITION ->D, bright=16.0, colors=['(12,13,17)', '(14,15,19)', '(14,15,19)']
+y=920: STATE TRANSITION ->L, bright=46.1, colors=['(12,13,17)', '(153,154,158)', '(0,0,4)']
+y=922: BRIGHT_LINE avg=84.4
+y=924: BRIGHT_LINE avg=91.6
+y=926: BRIGHT_LINE avg=88.8
+y=928: BRIGHT_LINE avg=88.2
+y=930: BRIGHT_LINE avg=89.7
+y=932: BRIGHT_LINE avg=54.2
+y=934: STATE TRANSITION ->D, bright=9.8, colors=['(12,13,17)', '(8,9,13)', '(0,0,4)']
+y=950: STATE TRANSITION ->L, bright=39.8, colors=['(12,13,17)', '(18,19,23)', '(13,16,21)']
+y=952: BRIGHT_LINE avg=27.6
+y=954: BRIGHT_LINE avg=39.0
+y=956: BRIGHT_LINE avg=32.4
+y=958: BRIGHT_LINE avg=40.2
+y=960: BRIGHT_LINE avg=34.6
+y=962: BRIGHT_LINE avg=63.6
+y=964: BRIGHT_LINE avg=26.1
+y=966: STATE TRANSITION ->D, bright=16.8, colors=['(12,13,17)', '(24,25,29)', '(0,1,6)']
+y=1028: STATE TRANSITION ->L, bright=61.7, colors=['(12,13,17)', '(211,212,216)', '(17,18,22)']
+y=1030: BRIGHT_LINE avg=123.5
+y=1032: BRIGHT_LINE avg=119.1
+y=1034: BRIGHT_LINE avg=103.1
+y=1036: BRIGHT_LINE avg=100.0
+y=1038: BRIGHT_LINE avg=98.1
+y=1040: BRIGHT_LINE avg=75.8
+y=1042: STATE TRANSITION ->D, bright=17.0, colors=['(12,13,17)', '(19,20,24)', '(3,4,8)']
+y=1058: STATE TRANSITION ->L, bright=27.0, colors=['(12,13,17)', '(63,68,74)', '(0,1,5)']
+y=1060: BRIGHT_LINE avg=25.1
+y=1062: BRIGHT_LINE avg=31.4
+y=1064: BRIGHT_LINE avg=41.2
+y=1066: STATE TRANSITION ->D, bright=15.4, colors=['(12,13,17)', '(2,7,13)', '(13,18,22)']
+y=1070: STATE TRANSITION ->L, bright=37.4, colors=['(12,13,17)', '(12,17,23)', '(98,103,107)']
+y=1072: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1096: STATE TRANSITION ->L, bright=35.0, colors=['(12,13,17)', '(33,34,38)', '(33,34,38)']
+y=1098: STATE TRANSITION ->D, bright=19.0, colors=['(12,13,17)', '(17,18,22)', '(17,18,22)']
+y=1134: STATE TRANSITION ->L, bright=43.2, colors=['(12,13,17)', '(129,130,134)', '(12,13,17)']
+y=1136: BRIGHT_LINE avg=74.2
+y=1138: BRIGHT_LINE avg=73.2
+y=1140: BRIGHT_LINE avg=72.5
+y=1142: BRIGHT_LINE avg=73.7
+y=1144: BRIGHT_LINE avg=74.2
+y=1146: BRIGHT_LINE avg=42.5
+y=1148: STATE TRANSITION ->D, bright=16.5, colors=['(12,13,17)', '(22,23,27)', '(12,13,17)']
+y=1164: STATE TRANSITION ->L, bright=30.5, colors=['(12,13,17)', '(66,67,71)', '(16,17,21)']
+y=1166: BRIGHT_LINE avg=52.8
+y=1168: STATE TRANSITION ->D, bright=24.2, colors=['(12,13,17)', '(41,45,48)', '(18,21,26)']
+y=1172: STATE TRANSITION ->L, bright=26.2, colors=['(12,13,17)', '(54,58,61)', '(13,16,21)']
+y=1174: BRIGHT_LINE avg=39.8
+y=1176: BRIGHT_LINE avg=32.8
+y=1178: STATE TRANSITION ->D, bright=17.0, colors=['(12,13,17)', '(8,12,15)', '(23,26,31)']
+y=1204: STATE TRANSITION ->L, bright=34.0, colors=['(12,13,17)', '(32,33,37)', '(32,33,37)']
+y=1206: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1240: STATE TRANSITION ->L, bright=76.4, colors=['(12,13,17)', '(254,255,255)', '(21,22,26)']
+y=1242: BRIGHT_LINE avg=59.5
+y=1244: BRIGHT_LINE avg=70.2
+y=1246: BRIGHT_LINE avg=27.2
+y=1248: STATE TRANSITION ->D, bright=18.2, colors=['(12,13,17)', '(31,32,36)', '(10,11,15)']
+y=1252: STATE TRANSITION ->L, bright=39.2, colors=['(12,13,17)', '(108,109,113)', '(17,18,22)']
+y=1254: BRIGHT_LINE avg=72.0
+y=1256: BRIGHT_LINE avg=65.0
+y=1258: STATE TRANSITION ->D, bright=17.0, colors=['(12,13,17)', '(17,18,22)', '(19,20,24)']
+y=1272: STATE TRANSITION ->L, bright=30.1, colors=['(12,13,17)', '(92,96,99)', '(0,1,5)']
+y=1274: BRIGHT_LINE avg=63.9
+y=1276: STATE TRANSITION ->D, bright=22.0, colors=['(12,13,17)', '(39,43,46)', '(0,1,5)']
+y=1278: STATE TRANSITION ->L, bright=35.7, colors=['(12,13,17)', '(14,18,21)', '(18,23,27)']
+y=1280: BRIGHT_LINE avg=51.1
+y=1282: BRIGHT_LINE avg=56.6
+y=1284: STATE TRANSITION ->D, bright=18.8, colors=['(12,13,17)', '(28,29,33)', '(16,17,21)']
+y=1310: STATE TRANSITION ->L, bright=36.0, colors=['(12,13,17)', '(34,35,39)', '(34,35,39)']
+y=1312: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1346: STATE TRANSITION ->L, bright=62.1, colors=['(12,13,17)', '(0,0,4)', '(217,218,222)']
+y=1348: BRIGHT_LINE avg=46.2
+y=1350: BRIGHT_LINE avg=66.3
+y=1352: BRIGHT_LINE avg=72.9
+y=1354: BRIGHT_LINE avg=67.5
+y=1356: BRIGHT_LINE avg=72.0
+y=1358: BRIGHT_LINE avg=72.4
+y=1360: BRIGHT_LINE avg=55.8
+y=1362: BRIGHT_LINE avg=68.8
+y=1364: BRIGHT_LINE avg=31.5
+y=1366: STATE TRANSITION ->D, bright=11.5, colors=['(12,13,17)', '(3,4,8)', '(11,12,16)']
+y=1378: STATE TRANSITION ->L, bright=53.9, colors=['(12,13,17)', '(53,58,62)', '(6,9,14)']
+y=1380: BRIGHT_LINE avg=41.2
+y=1382: BRIGHT_LINE avg=25.2
+y=1384: STATE TRANSITION ->D, bright=17.9, colors=['(12,13,17)', '(18,23,27)', '(1,4,9)']
+y=1386: STATE TRANSITION ->L, bright=32.2, colors=['(12,13,17)', '(39,44,48)', '(45,48,53)']
+y=1388: BRIGHT_LINE avg=33.4
+y=1390: BRIGHT_LINE avg=50.9
+y=1392: STATE TRANSITION ->D, bright=20.5, colors=['(12,13,17)', '(13,14,18)', '(7,8,12)']
+y=1418: STATE TRANSITION ->L, bright=38.0, colors=['(12,13,17)', '(36,37,41)', '(36,37,41)']
+y=1420: STATE TRANSITION ->D, bright=16.0, colors=['(12,13,17)', '(14,15,19)', '(14,15,19)']
+y=1452: STATE TRANSITION ->L, bright=29.8, colors=['(12,13,17)', '(75,76,80)', '(12,13,17)']
+y=1454: BRIGHT_LINE avg=72.2
+y=1456: BRIGHT_LINE avg=71.2
+y=1458: BRIGHT_LINE avg=105.5
+y=1460: BRIGHT_LINE avg=114.5
+y=1462: BRIGHT_LINE avg=74.2
+y=1464: BRIGHT_LINE avg=67.8
+y=1466: BRIGHT_LINE avg=91.2
+y=1468: BRIGHT_LINE avg=114.2
+y=1470: BRIGHT_LINE avg=59.5
+y=1472: BRIGHT_LINE avg=49.0
+y=1474: BRIGHT_LINE avg=70.2
+y=1476: STATE TRANSITION ->D, bright=13.5, colors=['(12,13,17)', '(12,13,17)', '(10,11,15)']
+y=1484: STATE TRANSITION ->L, bright=48.5, colors=['(12,13,17)', '(150,151,155)', '(12,13,17)']
+y=1486: BRIGHT_LINE avg=44.0
+y=1488: BRIGHT_LINE avg=94.2
+y=1490: BRIGHT_LINE avg=58.7
+y=1492: BRIGHT_LINE avg=90.2
+y=1494: BRIGHT_LINE avg=63.0
+y=1496: BRIGHT_LINE avg=57.2
+y=1498: BRIGHT_LINE avg=72.7
+y=1500: STATE TRANSITION ->D, bright=21.7, colors=['(12,13,17)', '(35,40,44)', '(9,14,18)']
+y=1578: STATE TRANSITION ->L, bright=29.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=52.5
+y=1582: BRIGHT_LINE avg=49.5
+y=1584: BRIGHT_LINE avg=51.0
+y=1586: STATE TRANSITION ->D, bright=17.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.44 PM (1).jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=38.4, colors=['(12,13,17)', '(41,102,191)', '(13,14,16)']
+y=38: BRIGHT_LINE avg=32.7
+y=40: BRIGHT_LINE avg=31.2
+y=42: BRIGHT_LINE avg=27.6
+y=44: STATE TRANSITION ->D, bright=16.2, colors=['(12,13,17)', '(3,18,49)', '(12,13,15)']
+y=46: STATE TRANSITION ->L, bright=25.4, colors=['(12,13,17)', '(31,56,97)', '(11,12,14)']
+y=48: BRIGHT_LINE avg=32.3
+y=50: BRIGHT_LINE avg=28.8
+y=52: STATE TRANSITION ->D, bright=17.2, colors=['(12,13,17)', '(11,27,43)', '(12,13,17)']
+y=126: STATE TRANSITION ->L, bright=48.2, colors=['(12,13,17)', '(140,141,145)', '(21,22,26)']
+y=128: BRIGHT_LINE avg=65.4
+y=130: STATE TRANSITION ->D, bright=19.1, colors=['(12,13,17)', '(8,9,11)', '(37,38,42)']
+y=132: STATE TRANSITION ->L, bright=36.1, colors=['(12,13,17)', '(0,1,3)', '(113,114,118)']
+y=134: BRIGHT_LINE avg=52.3
+y=136: BRIGHT_LINE avg=45.1
+y=138: STATE TRANSITION ->D, bright=24.1, colors=['(12,13,17)', '(2,3,5)', '(63,64,68)']
+y=140: STATE TRANSITION ->L, bright=40.8, colors=['(12,13,17)', '(128,129,131)', '(4,5,9)']
+y=142: BRIGHT_LINE avg=64.3
+y=144: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=192: STATE TRANSITION ->L, bright=38.2, colors=['(12,13,17)', '(34,37,44)', '(34,37,44)']
+y=194: BRIGHT_LINE avg=33.3
+y=196: BRIGHT_LINE avg=29.3
+y=198: BRIGHT_LINE avg=31.3
+y=200: BRIGHT_LINE avg=30.3
+y=202: BRIGHT_LINE avg=30.3
+y=204: BRIGHT_LINE avg=30.3
+y=206: BRIGHT_LINE avg=30.3
+y=208: BRIGHT_LINE avg=30.3
+y=210: BRIGHT_LINE avg=30.3
+y=212: BRIGHT_LINE avg=30.3
+y=214: BRIGHT_LINE avg=30.3
+y=216: BRIGHT_LINE avg=31.6
+y=218: BRIGHT_LINE avg=29.3
+y=220: BRIGHT_LINE avg=29.8
+y=222: BRIGHT_LINE avg=28.6
+y=224: BRIGHT_LINE avg=29.1
+y=226: BRIGHT_LINE avg=32.3
+y=228: BRIGHT_LINE avg=46.8
+y=230: BRIGHT_LINE avg=29.6
+y=232: BRIGHT_LINE avg=33.1
+y=234: BRIGHT_LINE avg=28.3
+y=236: BRIGHT_LINE avg=28.3
+y=238: BRIGHT_LINE avg=46.3
+y=240: BRIGHT_LINE avg=31.8
+y=242: BRIGHT_LINE avg=29.8
+y=244: BRIGHT_LINE avg=29.3
+y=246: BRIGHT_LINE avg=29.8
+y=248: BRIGHT_LINE avg=30.3
+y=250: BRIGHT_LINE avg=30.3
+y=252: BRIGHT_LINE avg=30.3
+y=254: BRIGHT_LINE avg=30.3
+y=256: BRIGHT_LINE avg=29.7
+y=258: BRIGHT_LINE avg=29.7
+y=260: BRIGHT_LINE avg=29.7
+y=262: BRIGHT_LINE avg=29.7
+y=264: BRIGHT_LINE avg=29.7
+y=266: BRIGHT_LINE avg=33.7
+y=268: STATE TRANSITION ->D, bright=12.7, colors=['(12,13,17)', '(9,13,16)', '(9,13,16)']
+y=314: STATE TRANSITION ->L, bright=25.9, colors=['(20,23,28)', '(29,32,37)', '(20,23,28)']
+y=316: STATE TRANSITION ->D, bright=23.4, colors=['(20,23,28)', '(19,22,27)', '(20,23,28)']
+y=326: STATE TRANSITION ->L, bright=57.9, colors=['(20,23,28)', '(157,160,165)', '(20,23,28)']
+y=328: BRIGHT_LINE avg=77.4
+y=330: BRIGHT_LINE avg=81.3
+y=332: BRIGHT_LINE avg=73.9
+y=334: STATE TRANSITION ->D, bright=23.4, colors=['(20,23,28)', '(19,22,27)', '(20,23,28)']
+y=348: STATE TRANSITION ->L, bright=46.7, colors=['(20,23,28)', '(115,118,123)', '(21,24,29)']
+y=350: BRIGHT_LINE avg=53.7
+y=352: BRIGHT_LINE avg=84.2
+y=354: BRIGHT_LINE avg=51.9
+y=356: BRIGHT_LINE avg=74.9
+y=358: BRIGHT_LINE avg=46.2
+y=360: BRIGHT_LINE avg=75.2
+y=362: BRIGHT_LINE avg=44.9
+y=364: BRIGHT_LINE avg=25.4
+y=366: STATE TRANSITION ->D, bright=23.2, colors=['(20,23,28)', '(22,25,30)', '(16,21,27)']
+y=386: STATE TRANSITION ->L, bright=28.0, colors=['(26,27,31)', '(26,27,31)', '(26,27,31)']
+y=388: BRIGHT_LINE avg=37.0
+y=390: STATE TRANSITION ->D, bright=11.0, colors=['(9,10,14)', '(9,10,14)', '(9,10,14)']
+y=416: STATE TRANSITION ->L, bright=46.5, colors=['(12,13,17)', '(15,16,20)', '(133,134,138)']
+y=418: BRIGHT_LINE avg=49.5
+y=420: BRIGHT_LINE avg=63.5
+y=422: BRIGHT_LINE avg=100.4
+y=424: BRIGHT_LINE avg=170.0
+y=426: BRIGHT_LINE avg=148.0
+y=428: BRIGHT_LINE avg=114.7
+y=430: BRIGHT_LINE avg=75.8
+y=432: BRIGHT_LINE avg=38.2
+y=434: BRIGHT_LINE avg=64.0
+y=436: STATE TRANSITION ->D, bright=13.5, colors=['(12,13,17)', '(19,20,24)', '(2,3,7)']
+y=452: STATE TRANSITION ->L, bright=51.5, colors=['(12,13,17)', '(74,79,83)', '(97,102,106)']
+y=454: BRIGHT_LINE avg=39.0
+y=456: STATE TRANSITION ->D, bright=15.0, colors=['(12,13,17)', '(23,28,32)', '(2,7,11)']
+y=460: STATE TRANSITION ->L, bright=34.8, colors=['(12,13,17)', '(103,108,112)', '(5,10,14)']
+y=462: STATE TRANSITION ->D, bright=19.0, colors=['(12,13,17)', '(39,44,48)', '(0,5,9)']
+y=488: STATE TRANSITION ->L, bright=37.0, colors=['(35,36,40)', '(35,36,40)', '(35,36,40)']
+y=490: STATE TRANSITION ->D, bright=11.0, colors=['(9,10,14)', '(9,10,14)', '(9,10,14)']
+y=516: STATE TRANSITION ->L, bright=82.0, colors=['(12,13,17)', '(160,161,165)', '(12,13,17)']
+y=518: BRIGHT_LINE avg=124.8
+y=520: BRIGHT_LINE avg=109.8
+y=522: BRIGHT_LINE avg=197.0
+y=524: BRIGHT_LINE avg=64.3
+y=526: BRIGHT_LINE avg=75.5
+y=528: BRIGHT_LINE avg=67.6
+y=530: BRIGHT_LINE avg=71.2
+y=532: BRIGHT_LINE avg=114.6
+y=534: BRIGHT_LINE avg=131.0
+y=536: BRIGHT_LINE avg=72.8
+y=538: BRIGHT_LINE avg=28.2
+y=540: STATE TRANSITION ->D, bright=13.2, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=548: STATE TRANSITION ->L, bright=30.1, colors=['(12,13,17)', '(76,79,86)', '(10,11,15)']
+y=550: BRIGHT_LINE avg=29.5
+y=552: BRIGHT_LINE avg=32.2
+y=554: STATE TRANSITION ->D, bright=21.9, colors=['(12,13,17)', '(49,54,60)', '(0,5,11)']
+y=556: STATE TRANSITION ->L, bright=45.8, colors=['(12,13,17)', '(144,151,157)', '(0,4,10)']
+y=558: STATE TRANSITION ->D, bright=23.8, colors=['(12,13,17)', '(43,50,56)', '(12,17,23)']
+y=560: STATE TRANSITION ->L, bright=34.3, colors=['(12,13,17)', '(76,80,83)', '(26,29,34)']
+y=562: STATE TRANSITION ->D, bright=15.7, colors=['(12,13,17)', '(24,25,29)', '(5,8,13)']
+y=618: STATE TRANSITION ->L, bright=66.3, colors=['(12,13,17)', '(42,43,47)', '(204,205,209)']
+y=620: BRIGHT_LINE avg=122.8
+y=622: BRIGHT_LINE avg=111.7
+y=624: BRIGHT_LINE avg=178.8
+y=626: BRIGHT_LINE avg=120.0
+y=628: BRIGHT_LINE avg=111.2
+y=630: BRIGHT_LINE avg=68.8
+y=632: BRIGHT_LINE avg=43.8
+y=634: BRIGHT_LINE avg=60.0
+y=636: STATE TRANSITION ->D, bright=11.6, colors=['(12,13,17)', '(13,14,18)', '(0,0,4)']
+y=652: STATE TRANSITION ->L, bright=52.4, colors=['(12,13,17)', '(89,90,94)', '(86,91,95)']
+y=654: BRIGHT_LINE avg=44.4
+y=656: STATE TRANSITION ->D, bright=16.6, colors=['(12,13,17)', '(14,18,21)', '(17,20,25)']
+y=660: STATE TRANSITION ->L, bright=51.6, colors=['(12,13,17)', '(108,112,115)', '(63,66,71)']
+y=662: STATE TRANSITION ->D, bright=20.8, colors=['(12,13,17)', '(31,35,38)', '(17,20,25)']
+y=664: STATE TRANSITION ->L, bright=32.8, colors=['(12,13,17)', '(10,14,17)', '(86,89,94)']
+y=666: STATE TRANSITION ->D, bright=22.6, colors=['(12,13,17)', '(10,14,17)', '(45,48,53)']
+y=688: STATE TRANSITION ->L, bright=40.0, colors=['(38,39,43)', '(38,39,43)', '(38,39,43)']
+y=690: STATE TRANSITION ->D, bright=12.0, colors=['(10,11,15)', '(10,11,15)', '(10,11,15)']
+y=716: STATE TRANSITION ->L, bright=27.0, colors=['(12,13,17)', '(18,19,23)', '(64,65,69)']
+y=718: BRIGHT_LINE avg=91.2
+y=720: BRIGHT_LINE avg=123.7
+y=722: BRIGHT_LINE avg=126.8
+y=724: BRIGHT_LINE avg=169.8
+y=726: BRIGHT_LINE avg=100.8
+y=728: BRIGHT_LINE avg=118.9
+y=730: BRIGHT_LINE avg=128.5
+y=732: BRIGHT_LINE avg=79.0
+y=734: BRIGHT_LINE avg=63.8
+y=736: STATE TRANSITION ->D, bright=13.2, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=752: STATE TRANSITION ->L, bright=41.2, colors=['(12,13,17)', '(60,63,68)', '(69,72,79)']
+y=754: BRIGHT_LINE avg=41.8
+y=756: STATE TRANSITION ->D, bright=24.0, colors=['(12,13,17)', '(33,38,42)', '(25,30,36)']
+y=760: STATE TRANSITION ->L, bright=62.5, colors=['(12,13,17)', '(103,108,112)', '(109,114,120)']
+y=762: STATE TRANSITION ->D, bright=20.2, colors=['(12,13,17)', '(22,27,31)', '(21,26,32)']
+y=764: STATE TRANSITION ->L, bright=30.5, colors=['(12,13,17)', '(7,12,16)', '(77,82,88)']
+y=766: BRIGHT_LINE avg=29.0
+y=768: STATE TRANSITION ->D, bright=14.1, colors=['(12,13,17)', '(12,13,17)', '(12,13,18)']
+y=788: STATE TRANSITION ->L, bright=39.0, colors=['(37,38,42)', '(37,38,42)', '(37,38,42)']
+y=790: STATE TRANSITION ->D, bright=17.0, colors=['(15,16,20)', '(15,16,20)', '(15,16,20)']
+y=820: STATE TRANSITION ->L, bright=58.2, colors=['(12,13,17)', '(196,197,201)', '(12,13,17)']
+y=822: BRIGHT_LINE avg=81.9
+y=824: BRIGHT_LINE avg=127.5
+y=826: BRIGHT_LINE avg=128.0
+y=828: BRIGHT_LINE avg=130.0
+y=830: BRIGHT_LINE avg=132.5
+y=832: BRIGHT_LINE avg=92.0
+y=834: BRIGHT_LINE avg=36.8
+y=836: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(19,20,24)', '(12,13,17)']
+y=848: STATE TRANSITION ->L, bright=44.8, colors=['(12,13,17)', '(12,15,20)', '(132,135,140)']
+y=850: BRIGHT_LINE avg=43.5
+y=852: BRIGHT_LINE avg=69.8
+y=854: BRIGHT_LINE avg=42.8
+y=856: BRIGHT_LINE avg=69.0
+y=858: BRIGHT_LINE avg=55.0
+y=860: BRIGHT_LINE avg=57.2
+y=862: BRIGHT_LINE avg=37.8
+y=864: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=916: STATE TRANSITION ->L, bright=36.2, colors=['(12,13,17)', '(101,102,106)', '(12,13,17)']
+y=918: BRIGHT_LINE avg=73.7
+y=920: BRIGHT_LINE avg=69.8
+y=922: BRIGHT_LINE avg=118.8
+y=924: BRIGHT_LINE avg=102.2
+y=926: BRIGHT_LINE avg=75.0
+y=928: BRIGHT_LINE avg=69.2
+y=930: BRIGHT_LINE avg=77.0
+y=932: BRIGHT_LINE avg=116.8
+y=934: BRIGHT_LINE avg=85.8
+y=936: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=948: STATE TRANSITION ->L, bright=29.3, colors=['(12,13,17)', '(66,69,74)', '(17,20,25)']
+y=950: BRIGHT_LINE avg=29.5
+y=952: BRIGHT_LINE avg=25.6
+y=954: BRIGHT_LINE avg=27.2
+y=956: BRIGHT_LINE avg=40.4
+y=958: BRIGHT_LINE avg=27.2
+y=960: BRIGHT_LINE avg=25.8
+y=962: STATE TRANSITION ->D, bright=19.2, colors=['(12,13,17)', '(44,45,49)', '(3,7,10)']
+y=988: STATE TRANSITION ->L, bright=38.0, colors=['(36,37,41)', '(36,37,41)', '(36,37,41)']
+y=990: STATE TRANSITION ->D, bright=15.0, colors=['(13,14,18)', '(13,14,18)', '(13,14,18)']
+y=1016: STATE TRANSITION ->L, bright=48.0, colors=['(12,13,17)', '(9,10,14)', '(152,153,157)']
+y=1018: BRIGHT_LINE avg=60.5
+y=1020: BRIGHT_LINE avg=96.8
+y=1022: BRIGHT_LINE avg=135.9
+y=1024: BRIGHT_LINE avg=174.2
+y=1026: BRIGHT_LINE avg=128.5
+y=1028: BRIGHT_LINE avg=94.2
+y=1030: BRIGHT_LINE avg=67.8
+y=1032: BRIGHT_LINE avg=59.2
+y=1034: BRIGHT_LINE avg=62.2
+y=1036: STATE TRANSITION ->D, bright=16.8, colors=['(12,13,17)', '(23,24,28)', '(16,17,21)']
+y=1048: STATE TRANSITION ->L, bright=31.3, colors=['(12,13,17)', '(5,6,10)', '(79,82,87)']
+y=1050: BRIGHT_LINE avg=26.4
+y=1052: BRIGHT_LINE avg=71.9
+y=1054: BRIGHT_LINE avg=42.9
+y=1056: BRIGHT_LINE avg=37.2
+y=1058: BRIGHT_LINE avg=45.5
+y=1060: BRIGHT_LINE avg=64.2
+y=1062: STATE TRANSITION ->D, bright=19.2, colors=['(12,13,17)', '(21,25,28)', '(8,11,16)']
+y=1116: STATE TRANSITION ->L, bright=40.8, colors=['(12,13,17)', '(119,120,124)', '(12,13,17)']
+y=1118: BRIGHT_LINE avg=70.2
+y=1120: BRIGHT_LINE avg=73.1
+y=1122: BRIGHT_LINE avg=123.1
+y=1124: BRIGHT_LINE avg=91.6
+y=1126: BRIGHT_LINE avg=71.1
+y=1128: BRIGHT_LINE avg=71.1
+y=1130: BRIGHT_LINE avg=71.4
+y=1132: BRIGHT_LINE avg=151.8
+y=1134: BRIGHT_LINE avg=103.1
+y=1136: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1148: STATE TRANSITION ->L, bright=30.0, colors=['(12,13,17)', '(74,75,79)', '(10,11,15)']
+y=1150: BRIGHT_LINE avg=31.8
+y=1152: BRIGHT_LINE avg=25.4
+y=1154: BRIGHT_LINE avg=26.7
+y=1156: BRIGHT_LINE avg=40.2
+y=1158: BRIGHT_LINE avg=27.9
+y=1160: STATE TRANSITION ->D, bright=23.8, colors=['(12,13,17)', '(70,75,81)', '(0,3,8)']
+y=1188: STATE TRANSITION ->L, bright=37.0, colors=['(35,36,40)', '(35,36,40)', '(35,36,40)']
+y=1190: STATE TRANSITION ->D, bright=13.0, colors=['(11,12,16)', '(11,12,16)', '(11,12,16)']
+y=1216: STATE TRANSITION ->L, bright=28.5, colors=['(12,13,17)', '(72,73,77)', '(9,10,14)']
+y=1218: BRIGHT_LINE avg=66.1
+y=1220: BRIGHT_LINE avg=71.8
+y=1222: BRIGHT_LINE avg=132.9
+y=1224: BRIGHT_LINE avg=63.8
+y=1226: BRIGHT_LINE avg=74.5
+y=1228: BRIGHT_LINE avg=74.0
+y=1230: BRIGHT_LINE avg=74.5
+y=1232: BRIGHT_LINE avg=76.0
+y=1234: BRIGHT_LINE avg=111.5
+y=1236: STATE TRANSITION ->D, bright=8.0, colors=['(12,13,17)', '(2,3,7)', '(4,5,9)']
+y=1248: STATE TRANSITION ->L, bright=25.5, colors=['(12,13,17)', '(58,61,66)', '(6,9,14)']
+y=1250: BRIGHT_LINE avg=30.2
+y=1252: BRIGHT_LINE avg=26.4
+y=1254: BRIGHT_LINE avg=31.4
+y=1256: BRIGHT_LINE avg=41.4
+y=1258: BRIGHT_LINE avg=29.2
+y=1260: BRIGHT_LINE avg=29.9
+y=1262: BRIGHT_LINE avg=26.2
+y=1264: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1288: STATE TRANSITION ->L, bright=40.0, colors=['(38,39,43)', '(38,39,43)', '(38,39,43)']
+y=1290: STATE TRANSITION ->D, bright=15.0, colors=['(13,14,18)', '(13,14,18)', '(13,14,18)']
+y=1318: STATE TRANSITION ->L, bright=41.2, colors=['(12,13,17)', '(28,29,33)', '(98,99,103)']
+y=1320: BRIGHT_LINE avg=122.0
+y=1322: BRIGHT_LINE avg=125.2
+y=1324: BRIGHT_LINE avg=97.5
+y=1326: BRIGHT_LINE avg=83.2
+y=1328: BRIGHT_LINE avg=80.4
+y=1330: BRIGHT_LINE avg=77.0
+y=1332: BRIGHT_LINE avg=81.2
+y=1334: STATE TRANSITION ->D, bright=15.5, colors=['(12,13,17)', '(8,9,13)', '(24,25,29)']
+y=1348: STATE TRANSITION ->L, bright=34.1, colors=['(12,13,17)', '(14,18,21)', '(66,71,75)']
+y=1350: BRIGHT_LINE avg=27.8
+y=1352: BRIGHT_LINE avg=72.5
+y=1354: BRIGHT_LINE avg=55.4
+y=1356: BRIGHT_LINE avg=32.2
+y=1358: BRIGHT_LINE avg=39.2
+y=1360: BRIGHT_LINE avg=62.0
+y=1362: STATE TRANSITION ->D, bright=21.7, colors=['(12,13,17)', '(13,14,18)', '(34,37,42)']
+y=1416: STATE TRANSITION ->L, bright=34.5, colors=['(12,13,17)', '(17,18,22)', '(26,27,31)']
+y=1418: BRIGHT_LINE avg=81.2
+y=1420: BRIGHT_LINE avg=104.2
+y=1422: BRIGHT_LINE avg=128.2
+y=1424: BRIGHT_LINE avg=87.8
+y=1426: BRIGHT_LINE avg=74.0
+y=1428: BRIGHT_LINE avg=71.0
+y=1430: BRIGHT_LINE avg=78.0
+y=1432: BRIGHT_LINE avg=122.4
+y=1434: BRIGHT_LINE avg=61.3
+y=1436: STATE TRANSITION ->D, bright=20.0, colors=['(12,13,17)', '(15,16,20)', '(26,27,31)']
+y=1448: STATE TRANSITION ->L, bright=32.1, colors=['(12,13,17)', '(10,11,15)', '(70,73,78)']
+y=1450: BRIGHT_LINE avg=28.2
+y=1452: BRIGHT_LINE avg=53.9
+y=1454: BRIGHT_LINE avg=58.9
+y=1456: BRIGHT_LINE avg=35.8
+y=1458: BRIGHT_LINE avg=39.8
+y=1460: BRIGHT_LINE avg=63.8
+y=1462: BRIGHT_LINE avg=32.5
+y=1464: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(10,14,17)', '(10,13,18)']
+y=1488: STATE TRANSITION ->L, bright=40.0, colors=['(38,39,43)', '(38,39,43)', '(38,39,43)']
+y=1490: STATE TRANSITION ->D, bright=13.0, colors=['(11,12,16)', '(11,12,16)', '(11,12,16)']
+y=1518: STATE TRANSITION ->L, bright=73.7, colors=['(12,13,17)', '(254,255,255)', '(12,13,17)']
+y=1520: BRIGHT_LINE avg=69.8
+y=1522: BRIGHT_LINE avg=186.9
+y=1524: BRIGHT_LINE avg=77.0
+y=1526: BRIGHT_LINE avg=69.0
+y=1528: BRIGHT_LINE avg=69.2
+y=1530: BRIGHT_LINE avg=73.5
+y=1532: BRIGHT_LINE avg=68.0
+y=1534: BRIGHT_LINE avg=119.5
+y=1536: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1548: STATE TRANSITION ->L, bright=28.5, colors=['(12,13,17)', '(63,64,68)', '(18,19,23)']
+y=1550: BRIGHT_LINE avg=31.5
+y=1552: BRIGHT_LINE avg=58.8
+y=1554: BRIGHT_LINE avg=26.8
+y=1556: BRIGHT_LINE avg=39.9
+y=1558: BRIGHT_LINE avg=30.2
+y=1560: BRIGHT_LINE avg=27.7
+y=1562: BRIGHT_LINE avg=55.2
+y=1564: STATE TRANSITION ->D, bright=17.4, colors=['(12,13,17)', '(1,6,12)', '(23,28,32)']
+y=1578: STATE TRANSITION ->L, bright=29.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=52.5
+y=1582: BRIGHT_LINE avg=49.5
+y=1584: BRIGHT_LINE avg=51.0
+y=1586: STATE TRANSITION ->D, bright=17.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.44 PM (2).jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=37.8, colors=['(12,13,17)', '(44,106,183)', '(11,12,14)']
+y=38: BRIGHT_LINE avg=34.1
+y=40: BRIGHT_LINE avg=32.5
+y=42: BRIGHT_LINE avg=27.1
+y=44: STATE TRANSITION ->D, bright=15.2, colors=['(12,13,17)', '(7,18,36)', '(11,12,14)']
+y=46: STATE TRANSITION ->L, bright=25.1, colors=['(12,13,17)', '(30,58,95)', '(10,11,13)']
+y=48: BRIGHT_LINE avg=31.8
+y=50: BRIGHT_LINE avg=29.4
+y=52: STATE TRANSITION ->D, bright=17.4, colors=['(12,13,17)', '(14,28,41)', '(12,13,17)']
+y=102: STATE TRANSITION ->L, bright=34.3, colors=['(12,13,17)', '(94,95,97)', '(12,13,17)']
+y=104: BRIGHT_LINE avg=74.2
+y=106: BRIGHT_LINE avg=67.8
+y=108: BRIGHT_LINE avg=72.8
+y=110: BRIGHT_LINE avg=74.0
+y=112: BRIGHT_LINE avg=70.6
+y=114: BRIGHT_LINE avg=71.6
+y=116: BRIGHT_LINE avg=71.8
+y=118: BRIGHT_LINE avg=70.8
+y=120: BRIGHT_LINE avg=74.0
+y=122: BRIGHT_LINE avg=70.3
+y=124: BRIGHT_LINE avg=70.8
+y=126: BRIGHT_LINE avg=70.1
+y=128: BRIGHT_LINE avg=65.8
+y=130: BRIGHT_LINE avg=74.2
+y=132: BRIGHT_LINE avg=39.3
+y=134: STATE TRANSITION ->D, bright=11.8, colors=['(12,13,17)', '(4,5,7)', '(12,13,17)']
+y=194: STATE TRANSITION ->L, bright=25.7, colors=['(12,13,17)', '(20,24,27)', '(28,32,35)']
+y=196: BRIGHT_LINE avg=73.7
+y=198: BRIGHT_LINE avg=80.2
+y=200: BRIGHT_LINE avg=81.3
+y=202: BRIGHT_LINE avg=75.2
+y=204: BRIGHT_LINE avg=81.3
+y=206: BRIGHT_LINE avg=75.9
+y=208: BRIGHT_LINE avg=79.9
+y=210: BRIGHT_LINE avg=78.7
+y=212: BRIGHT_LINE avg=78.7
+y=214: BRIGHT_LINE avg=75.4
+y=216: STATE TRANSITION ->D, bright=23.7, colors=['(12,13,17)', '(20,23,28)', '(20,24,27)']
+y=280: STATE TRANSITION ->L, bright=44.4, colors=['(12,13,17)', '(12,13,17)', '(132,136,139)']
+y=282: STATE TRANSITION ->D, bright=17.9, colors=['(12,13,17)', '(12,13,17)', '(26,30,33)']
+y=284: STATE TRANSITION ->L, bright=42.7, colors=['(12,13,17)', '(12,13,17)', '(125,129,132)']
+y=286: BRIGHT_LINE avg=29.4
+y=288: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=292: STATE TRANSITION ->L, bright=51.5, colors=['(12,13,17)', '(12,13,17)', '(162,163,167)']
+y=294: STATE TRANSITION ->D, bright=12.0, colors=['(12,13,17)', '(12,13,17)', '(4,5,9)']
+y=508: STATE TRANSITION ->L, bright=35.5, colors=['(12,13,17)', '(12,13,17)', '(98,99,103)']
+y=510: STATE TRANSITION ->D, bright=22.2, colors=['(12,13,17)', '(12,13,17)', '(45,46,50)']
+y=514: STATE TRANSITION ->L, bright=29.2, colors=['(12,13,17)', '(12,13,17)', '(70,75,79)']
+y=516: BRIGHT_LINE avg=30.2
+y=518: BRIGHT_LINE avg=28.9
+y=520: BRIGHT_LINE avg=29.4
+y=522: BRIGHT_LINE avg=31.4
+y=524: BRIGHT_LINE avg=29.9
+y=526: BRIGHT_LINE avg=28.2
+y=528: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=724: STATE TRANSITION ->L, bright=39.0, colors=['(12,13,17)', '(37,38,42)', '(37,38,42)']
+y=726: STATE TRANSITION ->D, bright=13.0, colors=['(12,13,17)', '(11,12,16)', '(11,12,16)']
+y=1578: STATE TRANSITION ->L, bright=28.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=51.5
+y=1582: BRIGHT_LINE avg=50.0
+y=1584: BRIGHT_LINE avg=49.0
+y=1586: STATE TRANSITION ->D, bright=18.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.44 PM (3).jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=37.8, colors=['(12,13,17)', '(44,106,183)', '(11,12,14)']
+y=38: BRIGHT_LINE avg=34.1
+y=40: BRIGHT_LINE avg=32.5
+y=42: BRIGHT_LINE avg=27.1
+y=44: STATE TRANSITION ->D, bright=15.2, colors=['(12,13,17)', '(7,18,36)', '(11,12,14)']
+y=46: STATE TRANSITION ->L, bright=25.1, colors=['(12,13,17)', '(30,58,95)', '(10,11,13)']
+y=48: BRIGHT_LINE avg=31.8
+y=50: BRIGHT_LINE avg=29.4
+y=52: STATE TRANSITION ->D, bright=17.4, colors=['(12,13,17)', '(14,28,41)', '(12,13,17)']
+y=114: STATE TRANSITION ->L, bright=65.6, colors=['(12,13,17)', '(12,13,17)', '(219,220,222)']
+y=116: BRIGHT_LINE avg=25.1
+y=118: STATE TRANSITION ->D, bright=15.1, colors=['(12,13,17)', '(12,13,17)', '(17,18,20)']
+y=124: STATE TRANSITION ->L, bright=27.8, colors=['(12,13,17)', '(12,13,17)', '(68,69,71)']
+y=126: BRIGHT_LINE avg=56.6
+y=128: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=406: STATE TRANSITION ->L, bright=64.6, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=408: BRIGHT_LINE avg=74.2
+y=410: BRIGHT_LINE avg=74.2
+y=412: BRIGHT_LINE avg=74.2
+y=414: BRIGHT_LINE avg=74.2
+y=416: BRIGHT_LINE avg=74.4
+y=418: BRIGHT_LINE avg=69.4
+y=420: BRIGHT_LINE avg=55.2
+y=422: BRIGHT_LINE avg=49.0
+y=424: BRIGHT_LINE avg=64.8
+y=426: BRIGHT_LINE avg=107.7
+y=428: BRIGHT_LINE avg=106.8
+y=430: BRIGHT_LINE avg=103.9
+y=432: BRIGHT_LINE avg=108.8
+y=434: BRIGHT_LINE avg=160.2
+y=436: BRIGHT_LINE avg=179.4
+y=438: BRIGHT_LINE avg=193.7
+y=440: BRIGHT_LINE avg=193.4
+y=442: BRIGHT_LINE avg=191.0
+y=444: BRIGHT_LINE avg=154.8
+y=446: BRIGHT_LINE avg=128.8
+y=448: BRIGHT_LINE avg=103.8
+y=450: BRIGHT_LINE avg=91.4
+y=452: BRIGHT_LINE avg=149.3
+y=454: BRIGHT_LINE avg=162.8
+y=456: BRIGHT_LINE avg=131.4
+y=458: BRIGHT_LINE avg=89.4
+y=460: BRIGHT_LINE avg=104.2
+y=462: BRIGHT_LINE avg=117.7
+y=464: BRIGHT_LINE avg=69.8
+y=466: BRIGHT_LINE avg=107.2
+y=468: BRIGHT_LINE avg=168.2
+y=470: BRIGHT_LINE avg=188.7
+y=472: BRIGHT_LINE avg=193.7
+y=474: BRIGHT_LINE avg=190.8
+y=476: BRIGHT_LINE avg=158.0
+y=478: BRIGHT_LINE avg=128.6
+y=480: BRIGHT_LINE avg=156.0
+y=482: BRIGHT_LINE avg=161.3
+y=484: BRIGHT_LINE avg=177.7
+y=486: BRIGHT_LINE avg=163.2
+y=488: BRIGHT_LINE avg=130.8
+y=490: BRIGHT_LINE avg=166.2
+y=492: BRIGHT_LINE avg=148.1
+y=494: BRIGHT_LINE avg=147.7
+y=496: BRIGHT_LINE avg=156.2
+y=498: BRIGHT_LINE avg=77.8
+y=500: BRIGHT_LINE avg=73.0
+y=502: BRIGHT_LINE avg=72.8
+y=504: BRIGHT_LINE avg=74.1
+y=506: BRIGHT_LINE avg=70.0
+y=508: STATE TRANSITION ->D, bright=19.2, colors=['(12,13,17)', '(12,13,17)', '(33,34,38)']
+y=570: STATE TRANSITION ->L, bright=48.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=572: BRIGHT_LINE avg=47.2
+y=574: BRIGHT_LINE avg=46.8
+y=576: BRIGHT_LINE avg=46.4
+y=578: BRIGHT_LINE avg=77.2
+y=580: BRIGHT_LINE avg=102.9
+y=582: BRIGHT_LINE avg=115.9
+y=584: BRIGHT_LINE avg=102.9
+y=586: BRIGHT_LINE avg=104.4
+y=588: BRIGHT_LINE avg=101.9
+y=590: BRIGHT_LINE avg=105.2
+y=592: BRIGHT_LINE avg=107.3
+y=594: BRIGHT_LINE avg=107.3
+y=596: BRIGHT_LINE avg=108.3
+y=598: BRIGHT_LINE avg=110.6
+y=600: BRIGHT_LINE avg=117.6
+y=602: BRIGHT_LINE avg=107.3
+y=604: BRIGHT_LINE avg=84.1
+y=606: BRIGHT_LINE avg=73.1
+y=608: STATE TRANSITION ->D, bright=19.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=642: STATE TRANSITION ->L, bright=125.9, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=644: BRIGHT_LINE avg=129.2
+y=646: BRIGHT_LINE avg=55.7
+y=648: STATE TRANSITION ->D, bright=13.7, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=666: STATE TRANSITION ->L, bright=64.3, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=668: BRIGHT_LINE avg=70.8
+y=670: BRIGHT_LINE avg=70.3
+y=672: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=724: STATE TRANSITION ->L, bright=38.3, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=726: STATE TRANSITION ->D, bright=11.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=730: STATE TRANSITION ->L, bright=35.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=732: BRIGHT_LINE avg=78.1
+y=734: BRIGHT_LINE avg=48.3
+y=736: BRIGHT_LINE avg=53.0
+y=738: BRIGHT_LINE avg=46.2
+y=740: STATE TRANSITION ->D, bright=14.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=780: STATE TRANSITION ->L, bright=54.0, colors=['(12,13,17)', '(12,13,17)', '(10,15,19)']
+y=782: BRIGHT_LINE avg=37.5
+y=784: BRIGHT_LINE avg=45.6
+y=786: STATE TRANSITION ->D, bright=13.3, colors=['(12,13,17)', '(12,13,17)', '(5,6,10)']
+y=788: STATE TRANSITION ->L, bright=36.6, colors=['(12,13,17)', '(12,13,17)', '(4,5,9)']
+y=790: BRIGHT_LINE avg=62.3
+y=792: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=878: STATE TRANSITION ->L, bright=36.5, colors=['(12,13,17)', '(95,96,100)', '(19,20,24)']
+y=880: BRIGHT_LINE avg=64.8
+y=882: BRIGHT_LINE avg=75.8
+y=884: BRIGHT_LINE avg=75.5
+y=886: BRIGHT_LINE avg=47.2
+y=888: BRIGHT_LINE avg=27.0
+y=890: STATE TRANSITION ->D, bright=23.1, colors=['(12,13,17)', '(0,0,4)', '(61,62,66)']
+y=924: STATE TRANSITION ->L, bright=32.0, colors=['(12,13,17)', '(30,31,35)', '(30,31,35)']
+y=926: STATE TRANSITION ->D, bright=13.0, colors=['(12,13,17)', '(11,12,16)', '(11,12,16)']
+y=958: STATE TRANSITION ->L, bright=50.5, colors=['(12,13,17)', '(158,159,163)', '(12,13,17)']
+y=960: BRIGHT_LINE avg=73.1
+y=962: BRIGHT_LINE avg=70.1
+y=964: BRIGHT_LINE avg=109.1
+y=966: BRIGHT_LINE avg=92.0
+y=968: BRIGHT_LINE avg=126.5
+y=970: BRIGHT_LINE avg=182.3
+y=972: BRIGHT_LINE avg=119.1
+y=974: BRIGHT_LINE avg=80.4
+y=976: BRIGHT_LINE avg=116.8
+y=978: STATE TRANSITION ->D, bright=15.8, colors=['(12,13,17)', '(19,20,24)', '(14,15,19)']
+y=1042: STATE TRANSITION ->L, bright=45.8, colors=['(12,13,17)', '(139,140,144)', '(12,13,17)']
+y=1044: BRIGHT_LINE avg=67.0
+y=1046: BRIGHT_LINE avg=69.0
+y=1048: BRIGHT_LINE avg=75.8
+y=1050: BRIGHT_LINE avg=72.2
+y=1052: BRIGHT_LINE avg=108.9
+y=1054: BRIGHT_LINE avg=106.5
+y=1056: BRIGHT_LINE avg=106.9
+y=1058: BRIGHT_LINE avg=75.8
+y=1060: BRIGHT_LINE avg=61.5
+y=1062: STATE TRANSITION ->D, bright=17.0, colors=['(12,13,17)', '(15,16,20)', '(21,22,26)']
+y=1094: STATE TRANSITION ->L, bright=36.0, colors=['(12,13,17)', '(34,35,39)', '(34,35,39)']
+y=1096: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1174: STATE TRANSITION ->L, bright=35.7, colors=['(12,13,17)', '(20,24,27)', '(68,72,75)']
+y=1176: BRIGHT_LINE avg=65.2
+y=1178: BRIGHT_LINE avg=90.0
+y=1180: BRIGHT_LINE avg=37.4
+y=1182: STATE TRANSITION ->D, bright=23.9, colors=['(12,13,17)', '(3,7,10)', '(38,42,45)']
+y=1190: STATE TRANSITION ->L, bright=27.2, colors=['(12,13,17)', '(30,34,37)', '(24,27,32)']
+y=1192: BRIGHT_LINE avg=65.2
+y=1194: BRIGHT_LINE avg=72.9
+y=1196: STATE TRANSITION ->D, bright=21.9, colors=['(12,13,17)', '(13,17,20)', '(20,23,28)']
+y=1204: STATE TRANSITION ->L, bright=27.2, colors=['(12,13,17)', '(20,23,28)', '(23,26,31)']
+y=1206: BRIGHT_LINE avg=49.2
+y=1208: STATE TRANSITION ->D, bright=17.9, colors=['(12,13,17)', '(20,23,28)', '(15,18,23)']
+y=1216: STATE TRANSITION ->L, bright=51.2, colors=['(12,13,17)', '(20,23,28)', '(22,25,30)']
+y=1218: STATE TRANSITION ->D, bright=22.4, colors=['(12,13,17)', '(20,23,28)', '(23,26,31)']
+y=1472: STATE TRANSITION ->L, bright=36.7, colors=['(12,13,17)', '(33,36,41)', '(33,36,41)']
+y=1474: BRIGHT_LINE avg=31.7
+y=1476: BRIGHT_LINE avg=27.7
+y=1478: BRIGHT_LINE avg=29.7
+y=1480: BRIGHT_LINE avg=29.7
+y=1482: BRIGHT_LINE avg=29.7
+y=1484: BRIGHT_LINE avg=29.7
+y=1486: BRIGHT_LINE avg=29.7
+y=1488: BRIGHT_LINE avg=30.6
+y=1490: BRIGHT_LINE avg=30.7
+y=1492: BRIGHT_LINE avg=30.7
+y=1494: BRIGHT_LINE avg=30.7
+y=1496: BRIGHT_LINE avg=30.7
+y=1498: BRIGHT_LINE avg=30.7
+y=1500: BRIGHT_LINE avg=30.7
+y=1502: BRIGHT_LINE avg=30.7
+y=1504: BRIGHT_LINE avg=31.5
+y=1506: BRIGHT_LINE avg=32.0
+y=1508: BRIGHT_LINE avg=31.3
+y=1510: BRIGHT_LINE avg=31.0
+y=1512: BRIGHT_LINE avg=28.0
+y=1514: BRIGHT_LINE avg=31.3
+y=1516: BRIGHT_LINE avg=31.8
+y=1518: BRIGHT_LINE avg=31.3
+y=1520: BRIGHT_LINE avg=32.2
+y=1522: BRIGHT_LINE avg=31.2
+y=1524: BRIGHT_LINE avg=32.2
+y=1526: BRIGHT_LINE avg=31.2
+y=1528: BRIGHT_LINE avg=30.7
+y=1530: BRIGHT_LINE avg=30.7
+y=1532: BRIGHT_LINE avg=30.7
+y=1534: BRIGHT_LINE avg=30.7
+y=1536: BRIGHT_LINE avg=30.2
+y=1538: BRIGHT_LINE avg=29.7
+y=1540: BRIGHT_LINE avg=29.7
+y=1542: BRIGHT_LINE avg=29.7
+y=1544: BRIGHT_LINE avg=31.7
+y=1546: BRIGHT_LINE avg=29.7
+y=1548: BRIGHT_LINE avg=28.7
+y=1550: BRIGHT_LINE avg=37.7
+y=1552: STATE TRANSITION ->D, bright=13.9, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1578: STATE TRANSITION ->L, bright=28.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=51.5
+y=1582: BRIGHT_LINE avg=50.0
+y=1584: BRIGHT_LINE avg=49.0
+y=1586: STATE TRANSITION ->D, bright=18.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+
+================================================================================
+FILE: WhatsApp Image 2026-12-03 at 8.27.44 PM.jpeg
+Dimensions: 722x1599
+================================================================================
+y=36: STATE TRANSITION ->L, bright=38.4, colors=['(12,13,17)', '(41,102,191)', '(13,14,16)']
+y=38: BRIGHT_LINE avg=32.7
+y=40: BRIGHT_LINE avg=31.2
+y=42: BRIGHT_LINE avg=27.6
+y=44: STATE TRANSITION ->D, bright=16.2, colors=['(12,13,17)', '(3,18,49)', '(12,13,15)']
+y=46: STATE TRANSITION ->L, bright=25.4, colors=['(12,13,17)', '(31,56,97)', '(11,12,14)']
+y=48: BRIGHT_LINE avg=32.3
+y=50: BRIGHT_LINE avg=28.8
+y=52: STATE TRANSITION ->D, bright=17.2, colors=['(12,13,17)', '(11,27,43)', '(12,13,17)']
+y=126: STATE TRANSITION ->L, bright=36.8, colors=['(12,13,17)', '(9,10,14)', '(106,107,111)']
+y=128: BRIGHT_LINE avg=65.0
+y=130: BRIGHT_LINE avg=74.2
+y=132: BRIGHT_LINE avg=75.7
+y=134: BRIGHT_LINE avg=58.2
+y=136: BRIGHT_LINE avg=32.8
+y=138: STATE TRANSITION ->D, bright=12.2, colors=['(12,13,17)', '(12,13,17)', '(5,6,10)']
+y=206: STATE TRANSITION ->L, bright=31.2, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=208: BRIGHT_LINE avg=33.9
+y=210: BRIGHT_LINE avg=30.9
+y=212: BRIGHT_LINE avg=84.9
+y=214: BRIGHT_LINE avg=38.9
+y=216: BRIGHT_LINE avg=125.9
+y=218: BRIGHT_LINE avg=32.2
+y=220: BRIGHT_LINE avg=38.4
+y=222: BRIGHT_LINE avg=113.2
+y=224: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=242: STATE TRANSITION ->L, bright=69.9, colors=['(12,13,17)', '(9,14,18)', '(67,70,75)']
+y=244: BRIGHT_LINE avg=49.4
+y=246: STATE TRANSITION ->D, bright=23.4, colors=['(12,13,17)', '(38,43,47)', '(0,0,5)']
+y=248: STATE TRANSITION ->L, bright=37.4, colors=['(12,13,17)', '(5,10,14)', '(6,9,14)']
+y=250: STATE TRANSITION ->D, bright=20.4, colors=['(12,13,17)', '(10,15,19)', '(8,11,16)']
+y=252: STATE TRANSITION ->L, bright=58.7, colors=['(12,13,17)', '(57,62,66)', '(4,7,12)']
+y=254: BRIGHT_LINE avg=40.2
+y=256: STATE TRANSITION ->D, bright=13.9, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=302: STATE TRANSITION ->L, bright=39.8, colors=['(12,13,17)', '(18,23,27)', '(103,104,108)']
+y=304: BRIGHT_LINE avg=76.2
+y=306: BRIGHT_LINE avg=78.2
+y=308: BRIGHT_LINE avg=78.5
+y=310: BRIGHT_LINE avg=135.0
+y=312: BRIGHT_LINE avg=130.0
+y=314: BRIGHT_LINE avg=133.5
+y=316: BRIGHT_LINE avg=131.8
+y=318: BRIGHT_LINE avg=150.0
+y=320: BRIGHT_LINE avg=133.4
+y=322: BRIGHT_LINE avg=132.4
+y=324: BRIGHT_LINE avg=129.4
+y=326: BRIGHT_LINE avg=130.4
+y=328: BRIGHT_LINE avg=123.5
+y=330: BRIGHT_LINE avg=134.2
+y=332: BRIGHT_LINE avg=131.7
+y=334: BRIGHT_LINE avg=94.4
+y=336: BRIGHT_LINE avg=73.8
+y=338: BRIGHT_LINE avg=73.1
+y=340: BRIGHT_LINE avg=41.1
+y=342: STATE TRANSITION ->D, bright=19.6, colors=['(12,13,17)', '(17,20,25)', '(16,17,21)']
+y=344: STATE TRANSITION ->L, bright=26.3, colors=['(12,13,17)', '(35,38,43)', '(12,13,17)']
+y=346: STATE TRANSITION ->D, bright=15.8, colors=['(12,13,17)', '(14,17,22)', '(12,13,17)']
+y=418: STATE TRANSITION ->L, bright=34.4, colors=['(12,13,17)', '(71,76,82)', '(20,23,28)']
+y=420: BRIGHT_LINE avg=38.2
+y=422: STATE TRANSITION ->D, bright=17.2, colors=['(12,13,17)', '(2,7,13)', '(20,23,28)']
+y=426: STATE TRANSITION ->L, bright=32.7, colors=['(12,13,17)', '(64,69,75)', '(20,23,28)']
+y=428: BRIGHT_LINE avg=34.7
+y=430: STATE TRANSITION ->D, bright=19.9, colors=['(12,13,17)', '(13,18,24)', '(20,23,28)']
+y=582: STATE TRANSITION ->L, bright=32.3, colors=['(12,13,17)', '(80,85,91)', '(1,6,12)']
+y=584: STATE TRANSITION ->D, bright=22.6, colors=['(12,13,17)', '(17,22,28)', '(25,30,36)']
+y=590: STATE TRANSITION ->L, bright=44.6, colors=['(12,13,17)', '(96,101,107)', '(34,39,45)']
+y=592: STATE TRANSITION ->D, bright=16.8, colors=['(12,13,17)', '(9,12,17)', '(13,16,21)']
+y=594: STATE TRANSITION ->L, bright=32.2, colors=['(12,13,17)', '(61,64,69)', '(23,26,31)']
+y=596: BRIGHT_LINE avg=34.5
+y=598: STATE TRANSITION ->D, bright=21.0, colors=['(12,13,17)', '(22,25,30)', '(17,20,25)']
+y=622: STATE TRANSITION ->L, bright=78.5, colors=['(12,13,17)', '(250,253,255)', '(20,23,28)']
+y=624: BRIGHT_LINE avg=74.2
+y=626: BRIGHT_LINE avg=78.8
+y=628: BRIGHT_LINE avg=78.4
+y=630: BRIGHT_LINE avg=76.2
+y=632: BRIGHT_LINE avg=78.8
+y=634: BRIGHT_LINE avg=78.6
+y=636: BRIGHT_LINE avg=77.0
+y=638: BRIGHT_LINE avg=44.5
+y=640: STATE TRANSITION ->D, bright=21.0, colors=['(12,13,17)', '(19,22,27)', '(20,23,28)']
+y=646: STATE TRANSITION ->L, bright=70.5, colors=['(12,13,17)', '(217,220,225)', '(20,23,28)']
+y=648: BRIGHT_LINE avg=73.2
+y=650: BRIGHT_LINE avg=65.0
+y=652: STATE TRANSITION ->D, bright=20.8, colors=['(12,13,17)', '(18,21,26)', '(20,23,28)']
+y=902: STATE TRANSITION ->L, bright=38.8, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=904: BRIGHT_LINE avg=38.0
+y=906: BRIGHT_LINE avg=37.9
+y=908: BRIGHT_LINE avg=37.9
+y=910: BRIGHT_LINE avg=37.9
+y=912: BRIGHT_LINE avg=37.9
+y=914: BRIGHT_LINE avg=37.9
+y=916: BRIGHT_LINE avg=37.9
+y=918: BRIGHT_LINE avg=37.9
+y=920: BRIGHT_LINE avg=34.9
+y=922: BRIGHT_LINE avg=38.7
+y=924: BRIGHT_LINE avg=40.9
+y=926: BRIGHT_LINE avg=58.2
+y=928: BRIGHT_LINE avg=58.3
+y=930: STATE TRANSITION ->D, bright=17.8, colors=['(12,13,17)', '(15,16,20)', '(15,16,20)']
+y=958: STATE TRANSITION ->L, bright=37.2, colors=['(12,13,17)', '(103,106,111)', '(12,13,17)']
+y=960: STATE TRANSITION ->D, bright=15.5, colors=['(12,13,17)', '(18,19,23)', '(12,13,17)']
+y=962: STATE TRANSITION ->L, bright=33.2, colors=['(12,13,17)', '(89,90,94)', '(12,13,17)']
+y=964: STATE TRANSITION ->D, bright=11.8, colors=['(12,13,17)', '(3,4,8)', '(12,13,17)']
+y=1030: STATE TRANSITION ->L, bright=45.3, colors=['(12,13,17)', '(37,40,45)', '(109,112,117)']
+y=1032: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(10,13,18)', '(10,13,18)']
+y=1144: STATE TRANSITION ->L, bright=41.7, colors=['(12,13,17)', '(121,125,128)', '(12,13,17)']
+y=1146: STATE TRANSITION ->D, bright=14.3, colors=['(12,13,17)', '(11,16,19)', '(12,13,17)']
+y=1150: STATE TRANSITION ->L, bright=40.6, colors=['(12,13,17)', '(116,121,124)', '(12,13,17)']
+y=1152: STATE TRANSITION ->D, bright=10.8, colors=['(12,13,17)', '(0,0,4)', '(12,13,17)']
+y=1154: STATE TRANSITION ->L, bright=32.2, colors=['(12,13,17)', '(85,86,90)', '(12,13,17)']
+y=1156: STATE TRANSITION ->D, bright=21.2, colors=['(12,13,17)', '(41,42,46)', '(12,13,17)']
+y=1198: STATE TRANSITION ->L, bright=31.2, colors=['(12,13,17)', '(81,82,86)', '(12,13,17)']
+y=1200: BRIGHT_LINE avg=48.1
+y=1202: BRIGHT_LINE avg=38.3
+y=1204: BRIGHT_LINE avg=62.3
+y=1206: BRIGHT_LINE avg=83.6
+y=1208: BRIGHT_LINE avg=73.1
+y=1210: BRIGHT_LINE avg=42.3
+y=1212: BRIGHT_LINE avg=49.3
+y=1214: BRIGHT_LINE avg=66.1
+y=1216: STATE TRANSITION ->D, bright=14.8, colors=['(12,13,17)', '(14,15,19)', '(13,14,18)']
+y=1264: STATE TRANSITION ->L, bright=41.6, colors=['(12,13,17)', '(120,123,130)', '(12,13,17)']
+y=1266: STATE TRANSITION ->D, bright=11.2, colors=['(12,13,17)', '(0,1,7)', '(12,13,17)']
+y=1274: STATE TRANSITION ->L, bright=38.1, colors=['(12,13,17)', '(105,110,116)', '(12,13,17)']
+y=1276: STATE TRANSITION ->D, bright=17.8, colors=['(12,13,17)', '(24,29,35)', '(12,13,17)']
+y=1324: STATE TRANSITION ->L, bright=28.2, colors=['(12,13,17)', '(66,71,75)', '(12,13,17)']
+y=1326: BRIGHT_LINE avg=44.9
+y=1328: BRIGHT_LINE avg=45.9
+y=1330: STATE TRANSITION ->D, bright=15.9, colors=['(12,13,17)', '(18,21,26)', '(12,13,17)']
+y=1334: STATE TRANSITION ->L, bright=38.7, colors=['(12,13,17)', '(109,112,117)', '(12,13,17)']
+y=1336: STATE TRANSITION ->D, bright=14.4, colors=['(12,13,17)', '(12,15,20)', '(12,13,17)']
+y=1444: STATE TRANSITION ->L, bright=38.1, colors=['(12,13,17)', '(35,38,43)', '(82,85,90)']
+y=1446: STATE TRANSITION ->D, bright=13.8, colors=['(12,13,17)', '(14,17,22)', '(6,9,14)']
+y=1450: STATE TRANSITION ->L, bright=42.6, colors=['(12,13,17)', '(37,40,45)', '(98,101,106)']
+y=1452: BRIGHT_LINE avg=28.8
+y=1454: BRIGHT_LINE avg=79.3
+y=1456: STATE TRANSITION ->D, bright=14.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1494: STATE TRANSITION ->L, bright=32.4, colors=['(12,13,17)', '(9,12,17)', '(35,38,43)']
+y=1496: BRIGHT_LINE avg=71.2
+y=1498: BRIGHT_LINE avg=62.4
+y=1500: BRIGHT_LINE avg=58.4
+y=1502: BRIGHT_LINE avg=69.7
+y=1504: BRIGHT_LINE avg=63.1
+y=1506: BRIGHT_LINE avg=58.8
+y=1508: BRIGHT_LINE avg=56.3
+y=1510: STATE TRANSITION ->D, bright=23.6, colors=['(12,13,17)', '(12,13,17)', '(23,27,30)']
+y=1524: STATE TRANSITION ->L, bright=50.0, colors=['(12,13,17)', '(79,84,88)', '(60,63,68)']
+y=1526: BRIGHT_LINE avg=55.4
+y=1528: BRIGHT_LINE avg=49.7
+y=1530: BRIGHT_LINE avg=41.4
+y=1532: BRIGHT_LINE avg=47.5
+y=1534: BRIGHT_LINE avg=53.4
+y=1536: STATE TRANSITION ->D, bright=19.2, colors=['(12,13,17)', '(12,13,17)', '(33,34,38)']
+y=1578: STATE TRANSITION ->L, bright=29.0, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']
+y=1580: BRIGHT_LINE avg=52.5
+y=1582: BRIGHT_LINE avg=49.5
+y=1584: BRIGHT_LINE avg=51.0
+y=1586: STATE TRANSITION ->D, bright=17.5, colors=['(12,13,17)', '(12,13,17)', '(12,13,17)']

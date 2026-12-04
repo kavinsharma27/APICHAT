@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.apichat.app-mergeDebugResources-84:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\KAVIN SHARMA\\.gradle\\caches\\transforms-4\\8f0469b8abd4752c8db6c5fa331580c7\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}
